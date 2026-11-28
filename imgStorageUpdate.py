@@ -68,6 +68,26 @@ def get_pixabay_candidates(params_base, pages_to_try=5):
     return candidates, None
 
 
+# --- История ID для Civitai (чтобы картинки не повторялись) ---
+CIVITAI_HISTORY_FILE = os.path.join(os.getcwd(), "images", "civitai_history.txt")
+CIVITAI_HISTORY_LIMIT = 500
+
+
+def load_civitai_history():
+    if not os.path.isfile(CIVITAI_HISTORY_FILE):
+        return []
+    with open(CIVITAI_HISTORY_FILE, "r", encoding="utf-8") as f:
+        return [line.strip() for line in f if line.strip()]
+
+
+def save_civitai_history(history):
+    history = history[-CIVITAI_HISTORY_LIMIT:]
+    os.makedirs(os.path.dirname(CIVITAI_HISTORY_FILE), exist_ok=True)
+    with open(CIVITAI_HISTORY_FILE, "w", encoding="utf-8") as f:
+        f.write("\n".join(str(x) for x in history))
+# --- конец блока истории ---
+
+
 def fetch_all_wallpapers():
     today = datetime.date.today().strftime("%d %B %Y")
     images_dir = os.path.join(os.getcwd(), "images")
@@ -225,35 +245,56 @@ def fetch_all_wallpapers():
             pixabay_err = str(e)
             print(f"Error Pixabay: {e}")
 
-    # Civitai (AI images only, 16:9, no videos)
+    # Civitai (AI images only, wide horizontal, no repeats)
     try:
         sort = random.choice(["Most Reactions", "Most Comments", "Newest"])
+        period = random.choice(["Day", "Week", "Month"]) if sort != "Newest" else None
+
         civitai_params = {
-            "limit": 100,
+            "limit": 200,
             "sort": sort,
+            "type": "image",
             "nsfw": "false",
             "withMeta": "true",
         }
-        if sort != "Newest":
-            civitai_params["period"] = random.choice(["Week", "Month"])
+        if period:
+            civitai_params["period"] = period
 
         res = requests.get(CIVITAI_API, params=civitai_params, headers=HEADERS, timeout=20)
         res.raise_for_status()
         items = res.json().get("items", [])
 
-        target_ratio = 16 / 9
+        history = load_civitai_history()
+        used_ids = set(history)
+
+        # Широкий диапазон: отсекаем вертикальные и экстремально вытянутые.
+        # 1.3–2.5 нормально кроется через background-size: cover.
+        MIN_RATIO = 1.3
+        MAX_RATIO = 2.5
+
         candidates = []
         for item in items:
-            if (item.get("type") or "").lower() == "video":
+            if (item.get("type") or "").lower() != "image":
                 continue
             url_lower = (item.get("url") or "").lower()
             if any(ext in url_lower for ext in VIDEO_EXTS):
                 continue
             w, h = item.get("width"), item.get("height")
-            if not w or not h:
+            if not w or not h or h == 0:
                 continue
-            if abs(w / h - target_ratio) <= 0.02:
-                candidates.append(item)
+            ratio = w / h
+            if MIN_RATIO <= ratio <= MAX_RATIO:
+                if str(item.get("id")) not in used_ids:
+                    candidates.append(item)
+
+        # Если все подходящие уже были — берём любого подходящего (лучше повтор, чем пустая секция)
+        if not candidates:
+            for item in items:
+                if (item.get("type") or "").lower() != "image":
+                    continue
+                w, h = item.get("width"), item.get("height")
+                if w and h and MIN_RATIO <= w / h <= MAX_RATIO:
+                    candidates.append(item)
 
         if candidates:
             chosen = random.choice(candidates)
@@ -264,6 +305,9 @@ def fetch_all_wallpapers():
                 with open(os.path.join(images_dir, "civitai.jpg"), "wb") as f:
                     f.write(img_res.content)
 
+                history.append(str(chosen["id"]))
+                save_civitai_history(history)
+
                 meta = chosen.get("meta") or {}
                 prompt = (meta.get("prompt") or "AI generated image").replace("\n", " ")
                 civitai_data = {
@@ -271,14 +315,14 @@ def fetch_all_wallpapers():
                     "prompt": prompt[:200] + ("..." if len(prompt) > 200 else ""),
                     "resolution": f"{chosen['width']}x{chosen['height']}",
                     "url": f"https://civitai.com/images/{chosen['id']}",
-                    "author": meta.get("username") or "anonymous",
+                    "author": meta.get("username") or chosen.get("username") or "anonymous",
                 }
                 print("Civitai added!")
             else:
                 civitai_err = f"unexpected content-type {content_type}"
                 print(f"Error Civitai: {civitai_err}")
         else:
-            civitai_err = "no 16:9 images found in results"
+            civitai_err = "no suitable wide images found in results"
             print(f"Error Civitai: {civitai_err}")
     except Exception as e:
         civitai_err = str(e)
