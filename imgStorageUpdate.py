@@ -10,6 +10,9 @@ WALLHAVEN_API = "https://wallhaven.cc/api/v1/search?categories=100&purity=100&so
 PICSUM_API = "https://picsum.photos/1920/1080"
 PIXABAY_KEY = os.environ.get("PIXABAY_API_KEY")
 PIXABAY_API = "https://pixabay.com/api/"
+CIVITAI_API = "https://civitai.com/api/v1/images"
+
+VIDEO_EXTS = (".mp4", ".webm", ".mov", ".m4v", ".avi", ".mkv")
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -80,6 +83,8 @@ def fetch_all_wallpapers():
     picsum_err = None
     pixabay_data = None
     pixabay_err = None
+    civitai_data = None
+    civitai_err = None
 
     # Bing
     try:
@@ -220,6 +225,65 @@ def fetch_all_wallpapers():
             pixabay_err = str(e)
             print(f"Error Pixabay: {e}")
 
+    # Civitai (AI images only, 16:9, no videos)
+    try:
+        sort = random.choice(["Most Reactions", "Most Comments", "Newest"])
+        civitai_params = {
+            "limit": 100,
+            "sort": sort,
+            "nsfw": "false",
+            "withMeta": "true",
+        }
+        if sort != "Newest":
+            civitai_params["period"] = random.choice(["Week", "Month"])
+
+        res = requests.get(CIVITAI_API, params=civitai_params, headers=HEADERS, timeout=20)
+        res.raise_for_status()
+        items = res.json().get("items", [])
+
+        target_ratio = 16 / 9
+        candidates = []
+        for item in items:
+            if (item.get("type") or "").lower() == "video":
+                continue
+            url_lower = (item.get("url") or "").lower()
+            if any(ext in url_lower for ext in VIDEO_EXTS):
+                continue
+            w, h = item.get("width"), item.get("height")
+            if not w or not h:
+                continue
+            if abs(w / h - target_ratio) <= 0.02:
+                candidates.append(item)
+
+        if candidates:
+            chosen = random.choice(candidates)
+            img_res = requests.get(chosen["url"], headers=HEADERS, timeout=30)
+            img_res.raise_for_status()
+            content_type = img_res.headers.get("Content-Type", "")
+            if content_type.startswith("image/"):
+                with open(os.path.join(images_dir, "civitai.jpg"), "wb") as f:
+                    f.write(img_res.content)
+
+                meta = chosen.get("meta") or {}
+                prompt = (meta.get("prompt") or "AI generated image").replace("\n", " ")
+                civitai_data = {
+                    "id": chosen["id"],
+                    "prompt": prompt[:200] + ("..." if len(prompt) > 200 else ""),
+                    "resolution": f"{chosen['width']}x{chosen['height']}",
+                    "url": f"https://civitai.com/images/{chosen['id']}",
+                    "author": meta.get("username") or "anonymous",
+                }
+                print("Civitai added!")
+            else:
+                civitai_err = f"unexpected content-type {content_type}"
+                print(f"Error Civitai: {civitai_err}")
+        else:
+            civitai_err = "no 16:9 images found in results"
+            print(f"Error Civitai: {civitai_err}")
+    except Exception as e:
+        civitai_err = str(e)
+        print(f"Error Civitai: {e}")
+
     readme_content = "# Daily Wallpaper Storage\n\n"
 
     # 1. Bing
@@ -287,6 +351,21 @@ def fetch_all_wallpapers():
 """
     else:
         readme_content += f"{pixabay_err}\n\n"
+    readme_content += "---\n\n"
+
+    # 6. Civitai (AI)
+    readme_content += "## 6. Civitai AI Image (`civitai.jpg`)\n"
+    if civitai_data:
+        readme_content += f"""![Civitai](images/civitai.jpg)
+* **ID:** [{civitai_data['id']}]({civitai_data['url']})
+* **Разрешение:** {civitai_data['resolution']}
+* **Автор:** {civitai_data['author']}
+* **Промпт:** {civitai_data['prompt']}
+* **Дата:** {today}
+
+"""
+    else:
+        readme_content += f"{civitai_err}\n\n"
 
     with open(os.path.join(os.getcwd(), "README.md"), "w", encoding="utf-8") as f:
         f.write(readme_content)
