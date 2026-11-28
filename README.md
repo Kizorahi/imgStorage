@@ -10,16 +10,16 @@
 
 ## 2. Unsplash (`unsplash.jpg`)
 ![Unsplash](images/unsplash.jpg)
-* **Описание:** A close-up profile of a red knot with mottled brown feathers against a blurred sandy background
+* **Описание:** A woman crouching beside a toddler playing in a park fountain on a summer day
 * **Дата:** 28 November 2026
-* **Автор:** [Matsvei Liatkouski](https://unsplash.com/@matt_liatkouski)
+* **Автор:** [Keithen Schwahn](https://unsplash.com/@keithen)
 
 ---
 
 ## 3. Wallhaven (`wallhaven.jpg`)
 ![Wallhaven](images/wallhaven.jpg)
-* **Заголовок:** [Wallhaven Wallpaper #5y6j23](https://wallhaven.cc/w/5y6j23)
-* **Разрешение:** 3840x2160
+* **Заголовок:** [Wallhaven Wallpaper #mlrvx8](https://wallhaven.cc/w/mlrvx8)
+* **Разрешение:** 2340x1080
 * **Дата:** 28 November 2026
 
 ---
@@ -27,32 +27,32 @@
 ## 4. Picsum (`picsum.jpg`)
 ![Picsum](images/picsum.jpg)
 * **Заголовок:** Picsum Random Photo
-* **Источник:** [https://fastly.picsum.photos/id/1068/1920/1080.jpg?hmac=BBujBk5W9_4CApRfYjKsS7qHc9HhqeN8aPdTj35GmvY](https://fastly.picsum.photos/id/1068/1920/1080.jpg?hmac=BBujBk5W9_4CApRfYjKsS7qHc9HhqeN8aPdTj35GmvY)
+* **Источник:** [https://fastly.picsum.photos/id/976/1920/1080.jpg?hmac=QcJ8AnloRj4bo8ATrrQv46ubYlb1GSf1rU7LXI2ZCwc](https://fastly.picsum.photos/id/976/1920/1080.jpg?hmac=QcJ8AnloRj4bo8ATrrQv46ubYlb1GSf1rU7LXI2ZCwc)
 * **Дата:** 28 November 2026
 
 ---
 
 ## 5. Pixabay (`pixabay.jpg`)
 ![Pixabay](images/pixabay.jpg)
-* **Заголовок:** Doors, choices, choose, decision, opportunity, choosing, option, entrance, decide, doorway, select, alternative, future, entering, chance, exit, confusion, labyrinth, complexity, maze, wayout, doors, doors, doors, doors, doors, choices, decision, opportunity, future, future, future, future, maze
-* **Разрешение:** 3000x1600
-* **Источник:** [https://pixabay.com/photos/doors-choices-choose-decision-1767562/](https://pixabay.com/photos/doors-choices-choose-decision-1767562/)
-* **Автор:** [qimono](https://pixabay.com/photos/doors-choices-choose-decision-1767562/)
+* **Заголовок:** Nature, forest, foliage, tree, nature background, windows wallpaper, leaf, background, green, plant, bright, natural, season, beautiful nature, summer, organic, environment, abstract, beauty, color, wood, leaves, design, floral, texture, nature wallpaper, lush, growth, 4k wallpaper, laptop wallpaper, wallpaper 4k, closeup, hd wallpaper, spring, landscape, free background, beautiful, autumn, light, botany, mac wallpaper, art, decoration, botanical, cool backgrounds, beautiful wallpaper, sun, free wallpaper, garden, colorful, wallpaper hd, freshness, wallpaper, macro, maple, full hd wallpaper, sunny, pattern, fall, 4k wallpaper 1920x1080, desktop backgrounds, ray, floral background, sunlight, graphic, branch
+* **Разрешение:** 5120x2880
+* **Источник:** [https://pixabay.com/photos/nature-forest-foliage-tree-leaf-1055091/](https://pixabay.com/photos/nature-forest-foliage-tree-leaf-1055091/)
+* **Автор:** [DigitalDesigner](https://pixabay.com/photos/nature-forest-foliage-tree-leaf-1055091/)
 * **Дата:** 28 November 2026
 
 ---
 
 ## 6. Civitai AI Image (`civitai.jpg`)
 ![Civitai](images/civitai.jpg)
-* **ID:** [149184271](https://civitai.com/images/149184271)
-* **Разрешение:** 2560x1440
-* **Автор:** DummyGuy
+* **ID:** [150493358](https://civitai.com/images/150493358)
+* **Разрешение:** 1376x768
+* **Автор:** Ch3xTh4t
 * **Промпт:** AI generated image
 * **Дата:** 28 November 2026
 
 ## 7. K-on! (`k-on.jpg`)
 ![Local](images/k-on.jpg)
-* **Файл:** `304.jpg`
+* **Файл:** `083.jpg`
 * **Папка:** `kon-illustration-archives-jpg`
 * **Дата:** 28 November 2026
 
