@@ -1,5 +1,4 @@
 name: Fetch Wallpaper Daily
-
 on:
   schedule:
     - cron: '0 10 * * *'
