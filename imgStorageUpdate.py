@@ -21,8 +21,6 @@ HEADERS = {
 
 
 def get_pixabay_candidates(params_base, pages_to_try=5):
-    """Собирает кандидатов 16:9 со случайных страниц Pixabay.
-    Возвращает (candidates, error_str)."""
     try:
         probe = dict(params_base, page=1)
         res = requests.get(PIXABAY_API, params=probe, headers=HEADERS, timeout=15)
@@ -67,8 +65,6 @@ def get_pixabay_candidates(params_base, pages_to_try=5):
 
     return candidates, None
 
-
-# --- История ID для Civitai (чтобы картинки не повторялись) ---
 CIVITAI_HISTORY_FILE = os.path.join(os.getcwd(), "images", "civitai_history.txt")
 CIVITAI_HISTORY_LIMIT = 500
 
@@ -85,7 +81,6 @@ def save_civitai_history(history):
     os.makedirs(os.path.dirname(CIVITAI_HISTORY_FILE), exist_ok=True)
     with open(CIVITAI_HISTORY_FILE, "w", encoding="utf-8") as f:
         f.write("\n".join(str(x) for x in history))
-# --- конец блока истории ---
 
 
 def fetch_all_wallpapers():
@@ -245,7 +240,7 @@ def fetch_all_wallpapers():
             pixabay_err = str(e)
             print(f"Error Pixabay: {e}")
 
-    # Civitai (AI images only, wide horizontal, no repeats)
+    # Civitai
     try:
         sort = random.choice(["Most Reactions", "Most Comments", "Newest"])
         period = random.choice(["Day", "Week", "Month"]) if sort != "Newest" else None
@@ -267,8 +262,6 @@ def fetch_all_wallpapers():
         history = load_civitai_history()
         used_ids = set(history)
 
-        # Широкий диапазон: отсекаем вертикальные и экстремально вытянутые.
-        # 1.3–2.5 нормально кроется через background-size: cover.
         MIN_RATIO = 1.3
         MAX_RATIO = 2.5
 
@@ -287,7 +280,6 @@ def fetch_all_wallpapers():
                 if str(item.get("id")) not in used_ids:
                     candidates.append(item)
 
-        # Если все подходящие уже были — берём любого подходящего (лучше повтор, чем пустая секция)
         if not candidates:
             for item in items:
                 if (item.get("type") or "").lower() != "image":
