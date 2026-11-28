@@ -10,7 +10,7 @@ README_FILE = os.path.join(os.getcwd(), "README.md")
 
 RESERVE_LIMIT = 360
 
-SECTION_HEADER = "## 6. K-on! (`k-on.jpg`)\n"
+SECTION_HEADER = "## 7. K-on! (`k-on.jpg`)\n"
 
 
 def collect_images():
