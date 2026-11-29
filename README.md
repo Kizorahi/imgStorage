@@ -2,59 +2,59 @@
 
 ## 1. Bing Wallpaper (`bing.jpg`)
 ![Bing](images/bing.jpg)
-* **Заголовок:** Brücken in die Vergangenheit
-* **Описание:** Altstadt und Moldau, Prag, Tschechien (© Lara_Uhryn/Getty Images)
-* **Дата:** 28 November 2026
+* **Заголовок:** Brücken schlagen
+* **Описание:** Die Sommarøy-Brücke aus der Vogelperspektive, Tromsø, Norwegen (© Roberto Moiola/Sysaworld/Getty Images)
+* **Дата:** 29 November 2026
 
 ---
 
 ## 2. Unsplash (`unsplash.jpg`)
 ![Unsplash](images/unsplash.jpg)
-* **Описание:** A woman crouching beside a toddler playing in a park fountain on a summer day
-* **Дата:** 28 November 2026
-* **Автор:** [Keithen Schwahn](https://unsplash.com/@keithen)
+* **Описание:** Silhouettes of people dining in an open-air restaurant overlooking a bright body of water
+* **Дата:** 29 November 2026
+* **Автор:** [Anuja Kulkarni](https://unsplash.com/@lookcloser_)
 
 ---
 
 ## 3. Wallhaven (`wallhaven.jpg`)
 ![Wallhaven](images/wallhaven.jpg)
-* **Заголовок:** [Wallhaven Wallpaper #mlrvx8](https://wallhaven.cc/w/mlrvx8)
-* **Разрешение:** 2340x1080
-* **Дата:** 28 November 2026
+* **Заголовок:** [Wallhaven Wallpaper #gwvld7](https://wallhaven.cc/w/gwvld7)
+* **Разрешение:** 5279x2823
+* **Дата:** 29 November 2026
 
 ---
 
 ## 4. Picsum (`picsum.jpg`)
 ![Picsum](images/picsum.jpg)
 * **Заголовок:** Picsum Random Photo
-* **Источник:** [https://fastly.picsum.photos/id/976/1920/1080.jpg?hmac=QcJ8AnloRj4bo8ATrrQv46ubYlb1GSf1rU7LXI2ZCwc](https://fastly.picsum.photos/id/976/1920/1080.jpg?hmac=QcJ8AnloRj4bo8ATrrQv46ubYlb1GSf1rU7LXI2ZCwc)
-* **Дата:** 28 November 2026
+* **Источник:** [https://fastly.picsum.photos/id/1/1920/1080.jpg?hmac=F3y4Fj0qI8heo51givSFTbNc8P5g1eR8ztnE7zDiVDg](https://fastly.picsum.photos/id/1/1920/1080.jpg?hmac=F3y4Fj0qI8heo51givSFTbNc8P5g1eR8ztnE7zDiVDg)
+* **Дата:** 29 November 2026
 
 ---
 
 ## 5. Pixabay (`pixabay.jpg`)
 ![Pixabay](images/pixabay.jpg)
-* **Заголовок:** Nature, forest, foliage, tree, nature background, windows wallpaper, leaf, background, green, plant, bright, natural, season, beautiful nature, summer, organic, environment, abstract, beauty, color, wood, leaves, design, floral, texture, nature wallpaper, lush, growth, 4k wallpaper, laptop wallpaper, wallpaper 4k, closeup, hd wallpaper, spring, landscape, free background, beautiful, autumn, light, botany, mac wallpaper, art, decoration, botanical, cool backgrounds, beautiful wallpaper, sun, free wallpaper, garden, colorful, wallpaper hd, freshness, wallpaper, macro, maple, full hd wallpaper, sunny, pattern, fall, 4k wallpaper 1920x1080, desktop backgrounds, ray, floral background, sunlight, graphic, branch
-* **Разрешение:** 5120x2880
-* **Источник:** [https://pixabay.com/photos/nature-forest-foliage-tree-leaf-1055091/](https://pixabay.com/photos/nature-forest-foliage-tree-leaf-1055091/)
-* **Автор:** [DigitalDesigner](https://pixabay.com/photos/nature-forest-foliage-tree-leaf-1055091/)
-* **Дата:** 28 November 2026
+* **Заголовок:** Flowers, fabrics, floral, free wallpaper, design, wallpaper hd, pattern, vintage, mac wallpaper, 4k wallpaper, beautiful flowers, full hd wallpaper, retro, texture, seamless, decoration, floral background, ornament, textile, decorative, spring, fashion, style, leaf, cute, wallpaper 4k, elegant, color, hd wallpaper, backdrop, drawing, love, desktop backgrounds, pink, holiday, background, cloth, nature, flower background, red, cool backgrounds, windows wallpaper, white, green, blue, beautiful wallpaper, laptop wallpaper, yellow, funny, free background, happiness, flower wallpaper, romantic, greeting, paper, 4k wallpaper 1920x1080, decor
+* **Разрешение:** 2048x1152
+* **Источник:** [https://pixabay.com/photos/flowers-fabrics-floral-design-676464/](https://pixabay.com/photos/flowers-fabrics-floral-design-676464/)
+* **Автор:** [DWilliam](https://pixabay.com/photos/flowers-fabrics-floral-design-676464/)
+* **Дата:** 29 November 2026
 
 ---
 
 ## 6. Civitai AI Image (`civitai.jpg`)
 ![Civitai](images/civitai.jpg)
-* **ID:** [150493358](https://civitai.com/images/150493358)
-* **Разрешение:** 1376x768
-* **Автор:** Ch3xTh4t
+* **ID:** [150606640](https://civitai.com/images/150606640)
+* **Разрешение:** 3648x2048
+* **Автор:** ex3000
 * **Промпт:** AI generated image
-* **Дата:** 28 November 2026
+* **Дата:** 29 November 2026
 
 ## 7. K-on! (`k-on.jpg`)
 ![Local](images/k-on.jpg)
-* **Файл:** `083.jpg`
+* **Файл:** `085.jpg`
 * **Папка:** `kon-illustration-archives-jpg`
-* **Дата:** 28 November 2026
+* **Дата:** 29 November 2026
 
 ---
 
