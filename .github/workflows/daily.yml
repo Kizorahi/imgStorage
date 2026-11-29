@@ -1,8 +1,7 @@
 name: Fetch Wallpaper Daily
 on:
   schedule:
-    - cron: '0 10 * * *'
-      timezone: "Europe/Berlin"
+    - cron: '0 2 * * *'
   workflow_dispatch:
 
 jobs:
