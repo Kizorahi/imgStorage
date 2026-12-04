@@ -10,9 +10,9 @@
 
 ## 2. Unsplash (`unsplash.jpg`)
 ![Unsplash](images/unsplash.jpg)
-* **Описание:** A low-angle view of a modern apartment building with curved balconies against a teal sky
+* **Описание:** A model of a y-wing starfighter suspended in front of a planet in a dark display
 * **Дата:** 04 December 2026
-* **Автор:** [Tom Macret](https://unsplash.com/@tom_macret)
+* **Автор:** [Juan Lodola](https://unsplash.com/@juanmartinlodola)
 
 ---
 
@@ -27,32 +27,32 @@
 ## 4. Picsum (`picsum.jpg`)
 ![Picsum](images/picsum.jpg)
 * **Заголовок:** Picsum Random Photo
-* **Источник:** [https://fastly.picsum.photos/id/629/1920/1080.jpg?hmac=eqQXQUmDv3hsK_uOLfmcTOGEF--0ugODZ8EASnOHjI4](https://fastly.picsum.photos/id/629/1920/1080.jpg?hmac=eqQXQUmDv3hsK_uOLfmcTOGEF--0ugODZ8EASnOHjI4)
+* **Источник:** [https://fastly.picsum.photos/id/316/1920/1080.jpg?hmac=ePKjLT9NShF6345zDYLbv-XLsJCQdGDzDv9JvWaVxmw](https://fastly.picsum.photos/id/316/1920/1080.jpg?hmac=ePKjLT9NShF6345zDYLbv-XLsJCQdGDzDv9JvWaVxmw)
 * **Дата:** 04 December 2026
 
 ---
 
 ## 5. Pixabay (`pixabay.jpg`)
 ![Pixabay](images/pixabay.jpg)
-* **Заголовок:** Starry sky, wallpaper 4k, night sky, nature wallpaper, hd wallpaper, full hd wallpaper, free background, desktop backgrounds, sky background, stars, nature background, beautiful wallpaper, night, nature, space wallpaper, sky, cool backgrounds, beautiful nature, space, cosmos, astro, astronomy, universe, 4k wallpaper 1920x1080, 4k wallpaper, galaxies, dark, evening, night photography, free wallpaper, constellation, mac wallpaper, astrophotography, windows wallpaper, milky way, background, laptop wallpaper, wallpaper hd, wallpaper, infinity
-* **Разрешение:** 6000x3375
-* **Источник:** [https://pixabay.com/photos/starry-sky-night-sky-stars-night-2675322/](https://pixabay.com/photos/starry-sky-night-sky-stars-night-2675322/)
-* **Автор:** [Felix-Mittermeier](https://pixabay.com/photos/starry-sky-night-sky-stars-night-2675322/)
+* **Заголовок:** Illustration, scene, blue, room, technology, abstract, windows wallpaper, electric, neon, wallpaper, electronic, mac wallpaper, installation, space wallpaper, wallpaper 4k, modern, laser, desktop backgrounds, show, bright, glow, the science, cool backgrounds, free wallpaper, background, full hd wallpaper, beautiful wallpaper, laptop wallpaper, free background, wallpaper hd, light, form, 4k wallpaper 1920x1080, 4k wallpaper, reflection, club, hd wallpaper, fluorescent, space, led
+* **Разрешение:** 3840x2160
+* **Источник:** [https://pixabay.com/photos/illustration-scene-blue-room-4918012/](https://pixabay.com/photos/illustration-scene-blue-room-4918012/)
+* **Автор:** [Gam-Ol](https://pixabay.com/photos/illustration-scene-blue-room-4918012/)
 * **Дата:** 04 December 2026
 
 ---
 
 ## 6. Civitai AI Image (`civitai.jpg`)
 ![Civitai](images/civitai.jpg)
-* **ID:** [151077788](https://civitai.com/images/151077788)
-* **Разрешение:** 1344x768
-* **Автор:** Gluehdeckel649
-* **Промпт:** AI generated image
+* **ID:** [151081821](https://civitai.com/images/151081821)
+* **Разрешение:** 592x448
+* **Автор:** guyanonymous
+* **Промпт:** <lora:MOSSwSh4rpD3tails:0.2> A sunk relief entirely in carved sandstone. Outlines cut deep into a flat wall, gently rounded shapes inside, buff and tan layers and sharp dark edges make up the whole re...
 * **Дата:** 04 December 2026
 
 ## 7. K-on! (`k-on.jpg`)
 ![Local](images/k-on.jpg)
-* **Файл:** `073.jpg`
+* **Файл:** `099.jpg`
 * **Папка:** `kon-illustration-archives-jpg`
 * **Дата:** 04 December 2026
 
