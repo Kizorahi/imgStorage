@@ -2,59 +2,59 @@
 
 ## 1. Bing Wallpaper (`bing.jpg`)
 ![Bing](images/bing.jpg)
-* **Заголовок:** Morgendämmerung über Valletta
-* **Описание:** Die Altstadt von Valletta, Malta (© RudyBalasko/Getty Images)
-* **Дата:** 02 December 2026
+* **Заголовок:** Schnell wie der Blitz
+* **Описание:** Gepardenweibchen mit Jungtier, Samburu, Kenia (© Andy Rouse/Nature Picture Library)
+* **Дата:** 04 December 2026
 
 ---
 
 ## 2. Unsplash (`unsplash.jpg`)
 ![Unsplash](images/unsplash.jpg)
-* **Описание:** A black and white view of a snow-covered forest ridge emerging from thick low clouds
-* **Дата:** 02 December 2026
-* **Автор:** [laura adai](https://unsplash.com/@lauraadaiphoto)
+* **Описание:** A low-angle view of a modern apartment building with curved balconies against a teal sky
+* **Дата:** 04 December 2026
+* **Автор:** [Tom Macret](https://unsplash.com/@tom_macret)
 
 ---
 
 ## 3. Wallhaven (`wallhaven.jpg`)
 ![Wallhaven](images/wallhaven.jpg)
-* **Заголовок:** [Wallhaven Wallpaper #k8rgqm](https://wallhaven.cc/w/k8rgqm)
-* **Разрешение:** 2048x1536
-* **Дата:** 02 December 2026
+* **Заголовок:** [Wallhaven Wallpaper #jer7wm](https://wallhaven.cc/w/jer7wm)
+* **Разрешение:** 2560x1440
+* **Дата:** 04 December 2026
 
 ---
 
 ## 4. Picsum (`picsum.jpg`)
 ![Picsum](images/picsum.jpg)
 * **Заголовок:** Picsum Random Photo
-* **Источник:** [https://fastly.picsum.photos/id/537/1920/1080.jpg?hmac=YDBQ2AN6_nqO5qrkPvSt5vW0FK425qK72hxwwLiRTm4](https://fastly.picsum.photos/id/537/1920/1080.jpg?hmac=YDBQ2AN6_nqO5qrkPvSt5vW0FK425qK72hxwwLiRTm4)
-* **Дата:** 02 December 2026
+* **Источник:** [https://fastly.picsum.photos/id/629/1920/1080.jpg?hmac=eqQXQUmDv3hsK_uOLfmcTOGEF--0ugODZ8EASnOHjI4](https://fastly.picsum.photos/id/629/1920/1080.jpg?hmac=eqQXQUmDv3hsK_uOLfmcTOGEF--0ugODZ8EASnOHjI4)
+* **Дата:** 04 December 2026
 
 ---
 
 ## 5. Pixabay (`pixabay.jpg`)
 ![Pixabay](images/pixabay.jpg)
-* **Заголовок:** Lights, desktop backgrounds, windows wallpaper, laptop wallpaper, 4k wallpaper 1920x1080, hd wallpaper, beautiful wallpaper, glow, wallpaper hd, mac wallpaper, full hd wallpaper, bokeh, free wallpaper, wallpaper 4k, abstract, free background, background, 4k wallpaper, cool backgrounds, uhd
-* **Разрешение:** 3840x2160
-* **Источник:** [https://pixabay.com/photos/lights-glow-bokeh-abstract-1772978/](https://pixabay.com/photos/lights-glow-bokeh-abstract-1772978/)
-* **Автор:** [tommyvideo](https://pixabay.com/photos/lights-glow-bokeh-abstract-1772978/)
-* **Дата:** 02 December 2026
+* **Заголовок:** Starry sky, wallpaper 4k, night sky, nature wallpaper, hd wallpaper, full hd wallpaper, free background, desktop backgrounds, sky background, stars, nature background, beautiful wallpaper, night, nature, space wallpaper, sky, cool backgrounds, beautiful nature, space, cosmos, astro, astronomy, universe, 4k wallpaper 1920x1080, 4k wallpaper, galaxies, dark, evening, night photography, free wallpaper, constellation, mac wallpaper, astrophotography, windows wallpaper, milky way, background, laptop wallpaper, wallpaper hd, wallpaper, infinity
+* **Разрешение:** 6000x3375
+* **Источник:** [https://pixabay.com/photos/starry-sky-night-sky-stars-night-2675322/](https://pixabay.com/photos/starry-sky-night-sky-stars-night-2675322/)
+* **Автор:** [Felix-Mittermeier](https://pixabay.com/photos/starry-sky-night-sky-stars-night-2675322/)
+* **Дата:** 04 December 2026
 
 ---
 
 ## 6. Civitai AI Image (`civitai.jpg`)
 ![Civitai](images/civitai.jpg)
-* **ID:** [150440131](https://civitai.com/images/150440131)
-* **Разрешение:** 2016x1248
-* **Автор:** initialT
-* **Промпт:** **Style & Color Palette** Anime illustration, (ziyong style, idolmaster_shiny_colors). Focus on a sophisticated color palette of Navy, Copper, Sage, Midnight Blue, and Rosewood. **Character** [subject...
-* **Дата:** 02 December 2026
+* **ID:** [151077788](https://civitai.com/images/151077788)
+* **Разрешение:** 1344x768
+* **Автор:** Gluehdeckel649
+* **Промпт:** AI generated image
+* **Дата:** 04 December 2026
 
 ## 7. K-on! (`k-on.jpg`)
 ![Local](images/k-on.jpg)
-* **Файл:** `067.jpg`
+* **Файл:** `073.jpg`
 * **Папка:** `kon-illustration-archives-jpg`
-* **Дата:** 02 December 2026
+* **Дата:** 04 December 2026
 
 ---
 
