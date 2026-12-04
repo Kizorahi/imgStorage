@@ -10,9 +10,9 @@
 
 ## 2. Unsplash (`unsplash.jpg`)
 ![Unsplash](images/unsplash.jpg)
-* **Описание:** A model of a y-wing starfighter suspended in front of a planet in a dark display
+* **Описание:** Sailboats on a lake with a city skyline in the distance behind pink flowers
 * **Дата:** 04 December 2026
-* **Автор:** [Juan Lodola](https://unsplash.com/@juanmartinlodola)
+* **Автор:** [Vida Huang](https://unsplash.com/@rebylulu)
 
 ---
 
@@ -27,32 +27,32 @@
 ## 4. Picsum (`picsum.jpg`)
 ![Picsum](images/picsum.jpg)
 * **Заголовок:** Picsum Random Photo
-* **Источник:** [https://fastly.picsum.photos/id/316/1920/1080.jpg?hmac=ePKjLT9NShF6345zDYLbv-XLsJCQdGDzDv9JvWaVxmw](https://fastly.picsum.photos/id/316/1920/1080.jpg?hmac=ePKjLT9NShF6345zDYLbv-XLsJCQdGDzDv9JvWaVxmw)
+* **Источник:** [https://fastly.picsum.photos/id/723/1920/1080.jpg?hmac=xomSWvvclfsdwWTIobGBmRzocgomzsfB3URvbO8WO_E](https://fastly.picsum.photos/id/723/1920/1080.jpg?hmac=xomSWvvclfsdwWTIobGBmRzocgomzsfB3URvbO8WO_E)
 * **Дата:** 04 December 2026
 
 ---
 
 ## 5. Pixabay (`pixabay.jpg`)
 ![Pixabay](images/pixabay.jpg)
-* **Заголовок:** Illustration, scene, blue, room, technology, abstract, windows wallpaper, electric, neon, wallpaper, electronic, mac wallpaper, installation, space wallpaper, wallpaper 4k, modern, laser, desktop backgrounds, show, bright, glow, the science, cool backgrounds, free wallpaper, background, full hd wallpaper, beautiful wallpaper, laptop wallpaper, free background, wallpaper hd, light, form, 4k wallpaper 1920x1080, 4k wallpaper, reflection, club, hd wallpaper, fluorescent, space, led
-* **Разрешение:** 3840x2160
-* **Источник:** [https://pixabay.com/photos/illustration-scene-blue-room-4918012/](https://pixabay.com/photos/illustration-scene-blue-room-4918012/)
-* **Автор:** [Gam-Ol](https://pixabay.com/photos/illustration-scene-blue-room-4918012/)
+* **Заголовок:** Background, hd wallpaper, sunlight, abstract, full hd wallpaper, windows wallpaper, blur, art, free wallpaper, insubstantial, graphic, mac wallpaper, desktop backgrounds, pattern, wallpaper hd, pastel, color, gradient, wallpaper 4k, spectrum, 4k wallpaper 1920x1080, bright, cool backgrounds, laptop wallpaper, light, colorful, effect, beautiful wallpaper, vibrant, blurred background, 4k wallpaper, backdrop, soft, free background, glowing
+* **Разрешение:** 5020x2801
+* **Источник:** [https://pixabay.com/photos/background-sunlight-abstract-blur-3185765/](https://pixabay.com/photos/background-sunlight-abstract-blur-3185765/)
+* **Автор:** [monicore](https://pixabay.com/photos/background-sunlight-abstract-blur-3185765/)
 * **Дата:** 04 December 2026
 
 ---
 
 ## 6. Civitai AI Image (`civitai.jpg`)
 ![Civitai](images/civitai.jpg)
-* **ID:** [151081821](https://civitai.com/images/151081821)
-* **Разрешение:** 592x448
-* **Автор:** guyanonymous
-* **Промпт:** <lora:MOSSwSh4rpD3tails:0.2> A sunk relief entirely in carved sandstone. Outlines cut deep into a flat wall, gently rounded shapes inside, buff and tan layers and sharp dark edges make up the whole re...
+* **ID:** [150327431](https://civitai.com/images/150327431)
+* **Разрешение:** 1184x888
+* **Автор:** SweetBunny666
+* **Промпт:** AI generated image
 * **Дата:** 04 December 2026
 
 ## 7. K-on! (`k-on.jpg`)
 ![Local](images/k-on.jpg)
-* **Файл:** `099.jpg`
+* **Файл:** `222.jpg`
 * **Папка:** `kon-illustration-archives-jpg`
 * **Дата:** 04 December 2026
 
