@@ -2,59 +2,59 @@
 
 ## 1. Bing Wallpaper (`bing.jpg`)
 ![Bing](images/bing.jpg)
-* **Заголовок:** Schnell wie der Blitz
-* **Описание:** Gepardenweibchen mit Jungtier, Samburu, Kenia (© Andy Rouse/Nature Picture Library)
-* **Дата:** 04 December 2026
+* **Заголовок:** Leben am Wasser
+* **Описание:** Bowman’s Beach Mangrovenkanal, Sanibel Island, Florida, USA (© Diana Robinson Photography/Getty Images)
+* **Дата:** 05 December 2026
 
 ---
 
 ## 2. Unsplash (`unsplash.jpg`)
 ![Unsplash](images/unsplash.jpg)
-* **Описание:** Sailboats on a lake with a city skyline in the distance behind pink flowers
-* **Дата:** 04 December 2026
-* **Автор:** [Vida Huang](https://unsplash.com/@rebylulu)
+* **Описание:** Long exposure star trails over a mountain range with scattered lights in the valley
+* **Дата:** 05 December 2026
+* **Автор:** [Marek Piwnicki](https://unsplash.com/@marekpiwnicki)
 
 ---
 
 ## 3. Wallhaven (`wallhaven.jpg`)
 ![Wallhaven](images/wallhaven.jpg)
-* **Заголовок:** [Wallhaven Wallpaper #jer7wm](https://wallhaven.cc/w/jer7wm)
-* **Разрешение:** 2560x1440
-* **Дата:** 04 December 2026
+* **Заголовок:** [Wallhaven Wallpaper #jer7jw](https://wallhaven.cc/w/jer7jw)
+* **Разрешение:** 3840x2160
+* **Дата:** 05 December 2026
 
 ---
 
 ## 4. Picsum (`picsum.jpg`)
 ![Picsum](images/picsum.jpg)
 * **Заголовок:** Picsum Random Photo
-* **Источник:** [https://fastly.picsum.photos/id/723/1920/1080.jpg?hmac=xomSWvvclfsdwWTIobGBmRzocgomzsfB3URvbO8WO_E](https://fastly.picsum.photos/id/723/1920/1080.jpg?hmac=xomSWvvclfsdwWTIobGBmRzocgomzsfB3URvbO8WO_E)
-* **Дата:** 04 December 2026
+* **Источник:** [https://fastly.picsum.photos/id/383/1920/1080.jpg?hmac=fKnYd21Sd66wXBYosz6c1OdH_MAT9Htq1AxLzNvyarY](https://fastly.picsum.photos/id/383/1920/1080.jpg?hmac=fKnYd21Sd66wXBYosz6c1OdH_MAT9Htq1AxLzNvyarY)
+* **Дата:** 05 December 2026
 
 ---
 
 ## 5. Pixabay (`pixabay.jpg`)
 ![Pixabay](images/pixabay.jpg)
-* **Заголовок:** Background, hd wallpaper, sunlight, abstract, full hd wallpaper, windows wallpaper, blur, art, free wallpaper, insubstantial, graphic, mac wallpaper, desktop backgrounds, pattern, wallpaper hd, pastel, color, gradient, wallpaper 4k, spectrum, 4k wallpaper 1920x1080, bright, cool backgrounds, laptop wallpaper, light, colorful, effect, beautiful wallpaper, vibrant, blurred background, 4k wallpaper, backdrop, soft, free background, glowing
-* **Разрешение:** 5020x2801
-* **Источник:** [https://pixabay.com/photos/background-sunlight-abstract-blur-3185765/](https://pixabay.com/photos/background-sunlight-abstract-blur-3185765/)
-* **Автор:** [monicore](https://pixabay.com/photos/background-sunlight-abstract-blur-3185765/)
-* **Дата:** 04 December 2026
+* **Заголовок:** Star, planet, galaxy, sun, cosmos, universe, space wallpaper, nature, blue sun, black sun, blue stars, black stars, blue galaxy, black galaxy, blue universe, black universe, blue wallpaper, black wallpaper, blue planet, black planet
+* **Разрешение:** 1920x1080
+* **Источник:** [https://pixabay.com/photos/star-planet-galaxy-sun-cosmos-2642382/](https://pixabay.com/photos/star-planet-galaxy-sun-cosmos-2642382/)
+* **Автор:** [Mikkehouse](https://pixabay.com/photos/star-planet-galaxy-sun-cosmos-2642382/)
+* **Дата:** 05 December 2026
 
 ---
 
 ## 6. Civitai AI Image (`civitai.jpg`)
 ![Civitai](images/civitai.jpg)
-* **ID:** [150327431](https://civitai.com/images/150327431)
-* **Разрешение:** 1184x888
-* **Автор:** SweetBunny666
+* **ID:** [148316633](https://civitai.com/images/148316633)
+* **Разрешение:** 3200x2432
+* **Автор:** hasemadao377
 * **Промпт:** AI generated image
-* **Дата:** 04 December 2026
+* **Дата:** 05 December 2026
 
 ## 7. K-on! (`k-on.jpg`)
 ![Local](images/k-on.jpg)
-* **Файл:** `222.jpg`
+* **Файл:** `421.jpg`
 * **Папка:** `kon-illustration-archives-jpg`
-* **Дата:** 04 December 2026
+* **Дата:** 05 December 2026
 
 ---
 
