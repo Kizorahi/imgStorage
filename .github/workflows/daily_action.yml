@@ -1,7 +1,7 @@
 name: Fetch Wallpaper Daily
 on:
   schedule:
-    - cron: '13 * * * *'
+    - cron: '*/5 * * * *'
   workflow_dispatch:
 
 jobs:
