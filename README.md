@@ -10,15 +10,15 @@
 
 ## 2. Unsplash (`unsplash.jpg`)
 ![Unsplash](images/unsplash.jpg)
-* **Описание:** Long exposure star trails over a mountain range with scattered lights in the valley
+* **Описание:** A cozy living room with a fireplace, plush ottomans, and a view into a kitchen
 * **Дата:** 05 December 2026
-* **Автор:** [Marek Piwnicki](https://unsplash.com/@marekpiwnicki)
+* **Автор:** [Clay Banks](https://unsplash.com/@claybanks)
 
 ---
 
 ## 3. Wallhaven (`wallhaven.jpg`)
 ![Wallhaven](images/wallhaven.jpg)
-* **Заголовок:** [Wallhaven Wallpaper #jer7jw](https://wallhaven.cc/w/jer7jw)
+* **Заголовок:** [Wallhaven Wallpaper #1qlyv9](https://wallhaven.cc/w/1qlyv9)
 * **Разрешение:** 3840x2160
 * **Дата:** 05 December 2026
 
@@ -27,33 +27,33 @@
 ## 4. Picsum (`picsum.jpg`)
 ![Picsum](images/picsum.jpg)
 * **Заголовок:** Picsum Random Photo
-* **Источник:** [https://fastly.picsum.photos/id/383/1920/1080.jpg?hmac=fKnYd21Sd66wXBYosz6c1OdH_MAT9Htq1AxLzNvyarY](https://fastly.picsum.photos/id/383/1920/1080.jpg?hmac=fKnYd21Sd66wXBYosz6c1OdH_MAT9Htq1AxLzNvyarY)
+* **Источник:** [https://fastly.picsum.photos/id/468/1920/1080.jpg?hmac=s9FmrsRjzQ8HoE7WFQNl7euBGdNYjYFsUDrm9bYRNyQ](https://fastly.picsum.photos/id/468/1920/1080.jpg?hmac=s9FmrsRjzQ8HoE7WFQNl7euBGdNYjYFsUDrm9bYRNyQ)
 * **Дата:** 05 December 2026
 
 ---
 
 ## 5. Pixabay (`pixabay.jpg`)
 ![Pixabay](images/pixabay.jpg)
-* **Заголовок:** Star, planet, galaxy, sun, cosmos, universe, space wallpaper, nature, blue sun, black sun, blue stars, black stars, blue galaxy, black galaxy, blue universe, black universe, blue wallpaper, black wallpaper, blue planet, black planet
-* **Разрешение:** 1920x1080
-* **Источник:** [https://pixabay.com/photos/star-planet-galaxy-sun-cosmos-2642382/](https://pixabay.com/photos/star-planet-galaxy-sun-cosmos-2642382/)
-* **Автор:** [Mikkehouse](https://pixabay.com/photos/star-planet-galaxy-sun-cosmos-2642382/)
+* **Заголовок:** Background, wallpaper, beautiful wallpaper, mac wallpaper, cool backgrounds, windows wallpaper, bokeh, desktop backgrounds, lights, decoration, holiday, laptop wallpaper, full hd wallpaper, hd wallpaper, free wallpaper, christmas, new year, xmas, celebration, design, decorative, merry, stars, shiny, free background, blurred, glowing, backdrop, 4k wallpaper 1920x1080, bright, glitter, modern, sparkle, effect, blurred background, 4k wallpaper, wallpaper 4k, blur, flare, shine, beam, energy, wallpaper hd, light, vivid
+* **Разрешение:** 4396x2454
+* **Источник:** [https://pixabay.com/photos/background-wallpaper-bokeh-lights-3009939/](https://pixabay.com/photos/background-wallpaper-bokeh-lights-3009939/)
+* **Автор:** [monicore](https://pixabay.com/photos/background-wallpaper-bokeh-lights-3009939/)
 * **Дата:** 05 December 2026
 
 ---
 
 ## 6. Civitai AI Image (`civitai.jpg`)
 ![Civitai](images/civitai.jpg)
-* **ID:** [148316633](https://civitai.com/images/148316633)
-* **Разрешение:** 3200x2432
-* **Автор:** hasemadao377
+* **ID:** [150911347](https://civitai.com/images/150911347)
+* **Разрешение:** 1913x1071
+* **Автор:** WULI_XD
 * **Промпт:** AI generated image
 * **Дата:** 05 December 2026
 
 ## 7. K-on! (`k-on.jpg`)
 ![Local](images/k-on.jpg)
-* **Файл:** `421.jpg`
-* **Папка:** `kon-illustration-archives-jpg`
+* **Файл:** `K-ONMovie9.jpg`
+* **Папка:** `K-on!`
 * **Дата:** 05 December 2026
 
 ---
