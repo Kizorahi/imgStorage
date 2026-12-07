@@ -2,59 +2,59 @@
 
 ## 1. Bing Wallpaper (`bing.jpg`)
 ![Bing](images/bing.jpg)
-* **Заголовок:** Ein Panorama wie aus dem Bilderbuch
-* **Описание:** Die Fischerbastei mit Blick auf die Donau, Budapest, Ungarn (© ZoltanGabor/Getty Images)
-* **Дата:** 06 December 2026
+* **Заголовок:** Strahlende Schönheit
+* **Описание:** Moraine Lake, Banff-Nationalpark, Kanada (© sara_winter/Getty Images)
+* **Дата:** 07 December 2026
 
 ---
 
 ## 2. Unsplash (`unsplash.jpg`)
 ![Unsplash](images/unsplash.jpg)
-* **Описание:** Painted ceiling beams with heraldic lions and thistle motifs in warm brown and green tones
-* **Дата:** 06 December 2026
-* **Автор:** [Beau Carpenter](https://unsplash.com/@btcarpenter)
+* **Описание:** A colorful chameleon with horns peering through lush green tropical foliage
+* **Дата:** 07 December 2026
+* **Автор:** [Nicolas Jehly](https://unsplash.com/@nicolasjehly)
 
 ---
 
 ## 3. Wallhaven (`wallhaven.jpg`)
 ![Wallhaven](images/wallhaven.jpg)
-* **Заголовок:** [Wallhaven Wallpaper #8gpm22](https://wallhaven.cc/w/8gpm22)
-* **Разрешение:** 1920x1080
-* **Дата:** 06 December 2026
+* **Заголовок:** [Wallhaven Wallpaper #jerpr5](https://wallhaven.cc/w/jerpr5)
+* **Разрешение:** 3840x2160
+* **Дата:** 07 December 2026
 
 ---
 
 ## 4. Picsum (`picsum.jpg`)
 ![Picsum](images/picsum.jpg)
 * **Заголовок:** Picsum Random Photo
-* **Источник:** [https://fastly.picsum.photos/id/417/1920/1080.jpg?hmac=DR7uh3tahjbzMvWZQpUBbQA4tNRDYQmcy-3k8VRPLio](https://fastly.picsum.photos/id/417/1920/1080.jpg?hmac=DR7uh3tahjbzMvWZQpUBbQA4tNRDYQmcy-3k8VRPLio)
-* **Дата:** 06 December 2026
+* **Источник:** [https://fastly.picsum.photos/id/549/1920/1080.jpg?hmac=1hIeUMZV460TH16u_QyyuH9ULmK5agbO66XNjhqB2so](https://fastly.picsum.photos/id/549/1920/1080.jpg?hmac=1hIeUMZV460TH16u_QyyuH9ULmK5agbO66XNjhqB2so)
+* **Дата:** 07 December 2026
 
 ---
 
 ## 5. Pixabay (`pixabay.jpg`)
 ![Pixabay](images/pixabay.jpg)
-* **Заголовок:** Earth, moon, ache, sunrise, space, universe, nature, astronomy, space travel, astronautics, science, night sky, research, nasa, globe, blue planet, starry sky, fantasy, planet, earth companion, star, cosmos, blue, orbit, space wallpaper
-* **Разрешение:** 7680x4320
-* **Источник:** [https://pixabay.com/photos/earth-moon-ache-sunrise-space-1388003/](https://pixabay.com/photos/earth-moon-ache-sunrise-space-1388003/)
-* **Автор:** [51581](https://pixabay.com/photos/earth-moon-ache-sunrise-space-1388003/)
-* **Дата:** 06 December 2026
+* **Заголовок:** Blue, modern, 4k wallpaper, free background, background, free wallpaper, art, abstract, design, backdrop, texture, style, pattern, motion, presentation, trendy, glow, 4k wallpaper 1920x1080, smooth, line, futuristic, laptop wallpaper, decorative, wallpaper hd, desktop backgrounds, creative, hd wallpaper, cool backgrounds, color, digital, banner, template, wallpaper 4k, full hd wallpaper, windows wallpaper, brochure, space wallpaper, cover, mac wallpaper, light, technology, beautiful wallpaper, space
+* **Разрешение:** 1920x1080
+* **Источник:** [https://pixabay.com/photos/blue-modern-background-art-569222/](https://pixabay.com/photos/blue-modern-background-art-569222/)
+* **Автор:** [Fotocitizen](https://pixabay.com/photos/blue-modern-background-art-569222/)
+* **Дата:** 07 December 2026
 
 ---
 
 ## 6. Civitai AI Image (`civitai.jpg`)
 ![Civitai](images/civitai.jpg)
-* **ID:** [151098377](https://civitai.com/images/151098377)
-* **Разрешение:** 2248x1400
-* **Автор:** X4Lch3mist
+* **ID:** [150129656](https://civitai.com/images/150129656)
+* **Разрешение:** 1216x832
+* **Автор:** morbiusgreen
 * **Промпт:** AI generated image
-* **Дата:** 06 December 2026
+* **Дата:** 07 December 2026
 
 ## 7. K-on! (`k-on.jpg`)
 ![Local](images/k-on.jpg)
-* **Файл:** `075.jpg`
+* **Файл:** `029.jpg`
 * **Папка:** `kon-illustration-archives-jpg`
-* **Дата:** 06 December 2026
+* **Дата:** 07 December 2026
 
 ---
 
