@@ -2,59 +2,59 @@
 
 ## 1. Bing Wallpaper (`bing.jpg`)
 ![Bing](images/bing.jpg)
-* **Заголовок:** Strahlende Schönheit
-* **Описание:** Moraine Lake, Banff-Nationalpark, Kanada (© sara_winter/Getty Images)
-* **Дата:** 07 December 2026
+* **Заголовок:** Tanz der Nordlichter
+* **Описание:** Schneebedeckter Wald unter den Nordlichtern, Levi, Lappland, Finnland (© Roberto Moiola/Getty Images)
+* **Дата:** 08 December 2026
 
 ---
 
 ## 2. Unsplash (`unsplash.jpg`)
 ![Unsplash](images/unsplash.jpg)
-* **Описание:** A colorful chameleon with horns peering through lush green tropical foliage
-* **Дата:** 07 December 2026
-* **Автор:** [Nicolas Jehly](https://unsplash.com/@nicolasjehly)
+* **Описание:** A snow-capped mountain peak rising above dark rocky slopes under a bright sky
+* **Дата:** 08 December 2026
+* **Автор:** [William Croucher](https://unsplash.com/@croucher)
 
 ---
 
 ## 3. Wallhaven (`wallhaven.jpg`)
 ![Wallhaven](images/wallhaven.jpg)
-* **Заголовок:** [Wallhaven Wallpaper #jerpr5](https://wallhaven.cc/w/jerpr5)
-* **Разрешение:** 3840x2160
-* **Дата:** 07 December 2026
+* **Заголовок:** [Wallhaven Wallpaper #vp36q3](https://wallhaven.cc/w/vp36q3)
+* **Разрешение:** 2560x1440
+* **Дата:** 08 December 2026
 
 ---
 
 ## 4. Picsum (`picsum.jpg`)
 ![Picsum](images/picsum.jpg)
 * **Заголовок:** Picsum Random Photo
-* **Источник:** [https://fastly.picsum.photos/id/549/1920/1080.jpg?hmac=1hIeUMZV460TH16u_QyyuH9ULmK5agbO66XNjhqB2so](https://fastly.picsum.photos/id/549/1920/1080.jpg?hmac=1hIeUMZV460TH16u_QyyuH9ULmK5agbO66XNjhqB2so)
-* **Дата:** 07 December 2026
+* **Источник:** [https://fastly.picsum.photos/id/115/1920/1080.jpg?hmac=LlFCg-Nk2ffFGVqFcsmb5mm_mkdJO7Iq3d-wg4A-N18](https://fastly.picsum.photos/id/115/1920/1080.jpg?hmac=LlFCg-Nk2ffFGVqFcsmb5mm_mkdJO7Iq3d-wg4A-N18)
+* **Дата:** 08 December 2026
 
 ---
 
 ## 5. Pixabay (`pixabay.jpg`)
 ![Pixabay](images/pixabay.jpg)
-* **Заголовок:** Blue, modern, 4k wallpaper, free background, background, free wallpaper, art, abstract, design, backdrop, texture, style, pattern, motion, presentation, trendy, glow, 4k wallpaper 1920x1080, smooth, line, futuristic, laptop wallpaper, decorative, wallpaper hd, desktop backgrounds, creative, hd wallpaper, cool backgrounds, color, digital, banner, template, wallpaper 4k, full hd wallpaper, windows wallpaper, brochure, space wallpaper, cover, mac wallpaper, light, technology, beautiful wallpaper, space
-* **Разрешение:** 1920x1080
-* **Источник:** [https://pixabay.com/photos/blue-modern-background-art-569222/](https://pixabay.com/photos/blue-modern-background-art-569222/)
-* **Автор:** [Fotocitizen](https://pixabay.com/photos/blue-modern-background-art-569222/)
-* **Дата:** 07 December 2026
+* **Заголовок:** Emily dickinson, susan gilbert, romance, 1860s, poet, american, 19th century, love, couple, romantic, lovers, relationship, feelings, ai generated
+* **Разрешение:** 3641x2048
+* **Источник:** [https://pixabay.com/photos/emily-dickinson-susan-gilbert-10218418/](https://pixabay.com/photos/emily-dickinson-susan-gilbert-10218418/)
+* **Автор:** [DeirdreGirl](https://pixabay.com/photos/emily-dickinson-susan-gilbert-10218418/)
+* **Дата:** 08 December 2026
 
 ---
 
 ## 6. Civitai AI Image (`civitai.jpg`)
 ![Civitai](images/civitai.jpg)
-* **ID:** [150129656](https://civitai.com/images/150129656)
-* **Разрешение:** 1216x832
-* **Автор:** morbiusgreen
-* **Промпт:** AI generated image
-* **Дата:** 07 December 2026
+* **ID:** [148718002](https://civitai.com/images/148718002)
+* **Разрешение:** 2048x1152
+* **Автор:** thecorruptme
+* **Промпт:** <lora:TextFusion_Refusal_Reduction Krea2:1> <lora:training_4786650-20261011064540953-nrv6:1> <lora:lora:0.6> A watercolor-and-ink illustration from the first-person viewpoint of a crimson robot, looki...
+* **Дата:** 08 December 2026
 
 ## 7. K-on! (`k-on.jpg`)
 ![Local](images/k-on.jpg)
-* **Файл:** `029.jpg`
+* **Файл:** `051.jpg`
 * **Папка:** `kon-illustration-archives-jpg`
-* **Дата:** 07 December 2026
+* **Дата:** 08 December 2026
 
 ---
 
