@@ -2,59 +2,59 @@
 
 ## 1. Bing Wallpaper (`bing.jpg`)
 ![Bing](images/bing.jpg)
-* **Заголовок:** Tanz der Nordlichter
-* **Описание:** Schneebedeckter Wald unter den Nordlichtern, Levi, Lappland, Finnland (© Roberto Moiola/Getty Images)
-* **Дата:** 08 December 2026
+* **Заголовок:** Im Glanz der Geschichte
+* **Описание:** Apollon-Tempel in Side, Antalya, Türkei (© ozgurdonmaz/Getty Images)
+* **Дата:** 09 December 2026
 
 ---
 
 ## 2. Unsplash (`unsplash.jpg`)
 ![Unsplash](images/unsplash.jpg)
-* **Описание:** A snow-capped mountain peak rising above dark rocky slopes under a bright sky
-* **Дата:** 08 December 2026
-* **Автор:** [William Croucher](https://unsplash.com/@croucher)
+* **Описание:** A dense layer of fallen brown oak leaves covering the ground in autumn
+* **Дата:** 09 December 2026
+* **Автор:** [Kate Trysh](https://unsplash.com/@katetrysh)
 
 ---
 
 ## 3. Wallhaven (`wallhaven.jpg`)
 ![Wallhaven](images/wallhaven.jpg)
-* **Заголовок:** [Wallhaven Wallpaper #vp36q3](https://wallhaven.cc/w/vp36q3)
-* **Разрешение:** 2560x1440
-* **Дата:** 08 December 2026
+* **Заголовок:** [Wallhaven Wallpaper #3qg12d](https://wallhaven.cc/w/3qg12d)
+* **Разрешение:** 3840x2160
+* **Дата:** 09 December 2026
 
 ---
 
 ## 4. Picsum (`picsum.jpg`)
 ![Picsum](images/picsum.jpg)
 * **Заголовок:** Picsum Random Photo
-* **Источник:** [https://fastly.picsum.photos/id/115/1920/1080.jpg?hmac=LlFCg-Nk2ffFGVqFcsmb5mm_mkdJO7Iq3d-wg4A-N18](https://fastly.picsum.photos/id/115/1920/1080.jpg?hmac=LlFCg-Nk2ffFGVqFcsmb5mm_mkdJO7Iq3d-wg4A-N18)
-* **Дата:** 08 December 2026
+* **Источник:** [https://fastly.picsum.photos/id/47/1920/1080.jpg?hmac=tqwPN3Cp36AlFqXYvRgX4S3UXDZLRskWAhCFxgumpbo](https://fastly.picsum.photos/id/47/1920/1080.jpg?hmac=tqwPN3Cp36AlFqXYvRgX4S3UXDZLRskWAhCFxgumpbo)
+* **Дата:** 09 December 2026
 
 ---
 
 ## 5. Pixabay (`pixabay.jpg`)
 ![Pixabay](images/pixabay.jpg)
-* **Заголовок:** Emily dickinson, susan gilbert, romance, 1860s, poet, american, 19th century, love, couple, romantic, lovers, relationship, feelings, ai generated
-* **Разрешение:** 3641x2048
-* **Источник:** [https://pixabay.com/photos/emily-dickinson-susan-gilbert-10218418/](https://pixabay.com/photos/emily-dickinson-susan-gilbert-10218418/)
-* **Автор:** [DeirdreGirl](https://pixabay.com/photos/emily-dickinson-susan-gilbert-10218418/)
-* **Дата:** 08 December 2026
+* **Заголовок:** Doors, choices, choose, open, decision, opportunity, choosing, career, option, entrance, challenge, way, decide, strategy, doorway, select, alternative, future, freedom, life, entering, finding, chance, exit, solution, confusion, labyrinth, complexity, search, goal, confused, puzzle, risk, courage, maze, problem, hard, game, wise, complex, white, creativity, wayout, elegant, gray life, gray future, gray gaming, gray door, gray game, gray games, gray puzzle, gray creative, doors, choose, decision, opportunity, career, career, challenge, strategy, future, future, confusion, confused, puzzle, puzzle, risk, risk, maze, maze, maze, maze, maze
+* **Разрешение:** 3000x1600
+* **Источник:** [https://pixabay.com/photos/doors-choices-choose-open-decision-1767559/](https://pixabay.com/photos/doors-choices-choose-open-decision-1767559/)
+* **Автор:** [qimono](https://pixabay.com/photos/doors-choices-choose-open-decision-1767559/)
+* **Дата:** 09 December 2026
 
 ---
 
 ## 6. Civitai AI Image (`civitai.jpg`)
 ![Civitai](images/civitai.jpg)
-* **ID:** [148718002](https://civitai.com/images/148718002)
-* **Разрешение:** 2048x1152
-* **Автор:** thecorruptme
-* **Промпт:** <lora:TextFusion_Refusal_Reduction Krea2:1> <lora:training_4786650-20261011064540953-nrv6:1> <lora:lora:0.6> A watercolor-and-ink illustration from the first-person viewpoint of a crimson robot, looki...
-* **Дата:** 08 December 2026
+* **ID:** [151593201](https://civitai.com/images/151593201)
+* **Разрешение:** 768x512
+* **Автор:** viktor_1977
+* **Промпт:** A forest walking path made of stone tiles, surrounded by thickets of vegetation, it is raining heavily.
+* **Дата:** 09 December 2026
 
 ## 7. K-on! (`k-on.jpg`)
 ![Local](images/k-on.jpg)
-* **Файл:** `051.jpg`
+* **Файл:** `396.jpg`
 * **Папка:** `kon-illustration-archives-jpg`
-* **Дата:** 08 December 2026
+* **Дата:** 09 December 2026
 
 ---
 
