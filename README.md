@@ -2,59 +2,59 @@
 
 ## 1. Bing Wallpaper (`bing.jpg`)
 ![Bing](images/bing.jpg)
-* **Заголовок:** Im Glanz der Geschichte
-* **Описание:** Apollon-Tempel in Side, Antalya, Türkei (© ozgurdonmaz/Getty Images)
-* **Дата:** 09 December 2026
+* **Заголовок:** Ein Hauch von Wildnis
+* **Описание:** Damhirsch im Morgengrauen, Cheshire, England (© Ben Hall/Nature Picture Library)
+* **Дата:** 10 December 2026
 
 ---
 
 ## 2. Unsplash (`unsplash.jpg`)
 ![Unsplash](images/unsplash.jpg)
-* **Описание:** A dense layer of fallen brown oak leaves covering the ground in autumn
-* **Дата:** 09 December 2026
-* **Автор:** [Kate Trysh](https://unsplash.com/@katetrysh)
+* **Описание:** A glowing tent at the base of a rocky mountain under a starry night sky
+* **Дата:** 10 December 2026
+* **Автор:** [Daniil Silantev](https://unsplash.com/@betagamma)
 
 ---
 
 ## 3. Wallhaven (`wallhaven.jpg`)
 ![Wallhaven](images/wallhaven.jpg)
-* **Заголовок:** [Wallhaven Wallpaper #3qg12d](https://wallhaven.cc/w/3qg12d)
-* **Разрешение:** 3840x2160
-* **Дата:** 09 December 2026
+* **Заголовок:** [Wallhaven Wallpaper #rqwlm7](https://wallhaven.cc/w/rqwlm7)
+* **Разрешение:** 1920x1080
+* **Дата:** 10 December 2026
 
 ---
 
 ## 4. Picsum (`picsum.jpg`)
 ![Picsum](images/picsum.jpg)
 * **Заголовок:** Picsum Random Photo
-* **Источник:** [https://fastly.picsum.photos/id/47/1920/1080.jpg?hmac=tqwPN3Cp36AlFqXYvRgX4S3UXDZLRskWAhCFxgumpbo](https://fastly.picsum.photos/id/47/1920/1080.jpg?hmac=tqwPN3Cp36AlFqXYvRgX4S3UXDZLRskWAhCFxgumpbo)
-* **Дата:** 09 December 2026
+* **Источник:** [https://fastly.picsum.photos/id/841/1920/1080.jpg?hmac=IrygbO5afmW770NW59fgq3PY_vUvfbeKuBM88qU7u-E](https://fastly.picsum.photos/id/841/1920/1080.jpg?hmac=IrygbO5afmW770NW59fgq3PY_vUvfbeKuBM88qU7u-E)
+* **Дата:** 10 December 2026
 
 ---
 
 ## 5. Pixabay (`pixabay.jpg`)
 ![Pixabay](images/pixabay.jpg)
-* **Заголовок:** Doors, choices, choose, open, decision, opportunity, choosing, career, option, entrance, challenge, way, decide, strategy, doorway, select, alternative, future, freedom, life, entering, finding, chance, exit, solution, confusion, labyrinth, complexity, search, goal, confused, puzzle, risk, courage, maze, problem, hard, game, wise, complex, white, creativity, wayout, elegant, gray life, gray future, gray gaming, gray door, gray game, gray games, gray puzzle, gray creative, doors, choose, decision, opportunity, career, career, challenge, strategy, future, future, confusion, confused, puzzle, puzzle, risk, risk, maze, maze, maze, maze, maze
-* **Разрешение:** 3000x1600
-* **Источник:** [https://pixabay.com/photos/doors-choices-choose-open-decision-1767559/](https://pixabay.com/photos/doors-choices-choose-open-decision-1767559/)
-* **Автор:** [qimono](https://pixabay.com/photos/doors-choices-choose-open-decision-1767559/)
-* **Дата:** 09 December 2026
+* **Заголовок:** Sunrise, sun, laptop wallpaper, clouds, 4k wallpaper, sky, windows wallpaper, wallpaper hd, full hd wallpaper, wallpaper 4k, nature background, mood, cool backgrounds, free wallpaper, nature, nature wallpaper, sunset, hd wallpaper, mac wallpaper, 4k wallpaper 1920x1080, beautiful wallpaper, sky background, desktop backgrounds, atmospheric, wallpaper, beautiful nature, free background, scenery
+* **Разрешение:** 5184x2747
+* **Источник:** [https://pixabay.com/photos/sunrise-sun-clouds-sky-mood-3533173/](https://pixabay.com/photos/sunrise-sun-clouds-sky-mood-3533173/)
+* **Автор:** [pixel2013](https://pixabay.com/photos/sunrise-sun-clouds-sky-mood-3533173/)
+* **Дата:** 10 December 2026
 
 ---
 
 ## 6. Civitai AI Image (`civitai.jpg`)
 ![Civitai](images/civitai.jpg)
-* **ID:** [151593201](https://civitai.com/images/151593201)
-* **Разрешение:** 768x512
-* **Автор:** viktor_1977
-* **Промпт:** A forest walking path made of stone tiles, surrounded by thickets of vegetation, it is raining heavily.
-* **Дата:** 09 December 2026
+* **ID:** [151633893](https://civitai.com/images/151633893)
+* **Разрешение:** 1376x768
+* **Автор:** Lady_Luminous
+* **Промпт:** A breathtaking ethereal Chinese fantasy landscape painting of three magnificent isolated stone pinnacles rising dramatically from an endless ocean of luminous turquoise-white clouds, each crowned with...
+* **Дата:** 10 December 2026
 
 ## 7. K-on! (`k-on.jpg`)
 ![Local](images/k-on.jpg)
-* **Файл:** `396.jpg`
+* **Файл:** `171.jpg`
 * **Папка:** `kon-illustration-archives-jpg`
-* **Дата:** 09 December 2026
+* **Дата:** 10 December 2026
 
 ---
 
