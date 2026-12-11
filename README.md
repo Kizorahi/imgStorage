@@ -2,59 +2,59 @@
 
 ## 1. Bing Wallpaper (`bing.jpg`)
 ![Bing](images/bing.jpg)
-* **Заголовок:** Ein Hauch von Wildnis
-* **Описание:** Damhirsch im Morgengrauen, Cheshire, England (© Ben Hall/Nature Picture Library)
-* **Дата:** 10 December 2026
+* **Заголовок:** Giganten der Natur
+* **Описание:** Panoramablick auf die Gipfel des Himalaya von Chopta, Uttarakhand, Indien (© Anand Purohit/Getty Images)
+* **Дата:** 11 December 2026
 
 ---
 
 ## 2. Unsplash (`unsplash.jpg`)
 ![Unsplash](images/unsplash.jpg)
-* **Описание:** A glowing tent at the base of a rocky mountain under a starry night sky
-* **Дата:** 10 December 2026
-* **Автор:** [Daniil Silantev](https://unsplash.com/@betagamma)
+* **Описание:** Two motorbikes parked in front of a building with orange and white walls
+* **Дата:** 11 December 2026
+* **Автор:** [Long Chung](https://unsplash.com/@chungj07)
 
 ---
 
 ## 3. Wallhaven (`wallhaven.jpg`)
 ![Wallhaven](images/wallhaven.jpg)
-* **Заголовок:** [Wallhaven Wallpaper #rqwlm7](https://wallhaven.cc/w/rqwlm7)
-* **Разрешение:** 1920x1080
-* **Дата:** 10 December 2026
+* **Заголовок:** [Wallhaven Wallpaper #3qgpqy](https://wallhaven.cc/w/3qgpqy)
+* **Разрешение:** 3840x2160
+* **Дата:** 11 December 2026
 
 ---
 
 ## 4. Picsum (`picsum.jpg`)
 ![Picsum](images/picsum.jpg)
 * **Заголовок:** Picsum Random Photo
-* **Источник:** [https://fastly.picsum.photos/id/841/1920/1080.jpg?hmac=IrygbO5afmW770NW59fgq3PY_vUvfbeKuBM88qU7u-E](https://fastly.picsum.photos/id/841/1920/1080.jpg?hmac=IrygbO5afmW770NW59fgq3PY_vUvfbeKuBM88qU7u-E)
-* **Дата:** 10 December 2026
+* **Источник:** [https://fastly.picsum.photos/id/1037/1920/1080.jpg?hmac=P8sWBLXOYn84PmYle5-HPxBI95vOhEZD0OItYhRdSs0](https://fastly.picsum.photos/id/1037/1920/1080.jpg?hmac=P8sWBLXOYn84PmYle5-HPxBI95vOhEZD0OItYhRdSs0)
+* **Дата:** 11 December 2026
 
 ---
 
 ## 5. Pixabay (`pixabay.jpg`)
 ![Pixabay](images/pixabay.jpg)
-* **Заголовок:** Sunrise, sun, laptop wallpaper, clouds, 4k wallpaper, sky, windows wallpaper, wallpaper hd, full hd wallpaper, wallpaper 4k, nature background, mood, cool backgrounds, free wallpaper, nature, nature wallpaper, sunset, hd wallpaper, mac wallpaper, 4k wallpaper 1920x1080, beautiful wallpaper, sky background, desktop backgrounds, atmospheric, wallpaper, beautiful nature, free background, scenery
-* **Разрешение:** 5184x2747
-* **Источник:** [https://pixabay.com/photos/sunrise-sun-clouds-sky-mood-3533173/](https://pixabay.com/photos/sunrise-sun-clouds-sky-mood-3533173/)
-* **Автор:** [pixel2013](https://pixabay.com/photos/sunrise-sun-clouds-sky-mood-3533173/)
-* **Дата:** 10 December 2026
+* **Заголовок:** Pattern, fabric, shape, abstract, free background, mosaic, desktop, wall, wallpaper, windows wallpaper, tile, geometric, repetition, mac wallpaper, wallpaper 4k, laptop wallpaper, decoration, free wallpaper, cool backgrounds, gold, wallpaper hd, 4k wallpaper 1920x1080, brown, full hd wallpaper, 4k wallpaper, yellow, triangles, desktop backgrounds, 3d wallpapers, beautiful wallpaper, 3d, decorative, geometry, minimal, backdrop, geometrical, hd wallpaper, brown abstract, brown wall, brown wallpaper, brown pattern
+* **Разрешение:** 3310x2000
+* **Источник:** [https://pixabay.com/photos/pattern-fabric-shape-abstract-3109720/](https://pixabay.com/photos/pattern-fabric-shape-abstract-3109720/)
+* **Автор:** [Princess_designs](https://pixabay.com/photos/pattern-fabric-shape-abstract-3109720/)
+* **Дата:** 11 December 2026
 
 ---
 
 ## 6. Civitai AI Image (`civitai.jpg`)
 ![Civitai](images/civitai.jpg)
-* **ID:** [151633893](https://civitai.com/images/151633893)
+* **ID:** [150169923](https://civitai.com/images/150169923)
 * **Разрешение:** 1376x768
-* **Автор:** Lady_Luminous
-* **Промпт:** A breathtaking ethereal Chinese fantasy landscape painting of three magnificent isolated stone pinnacles rising dramatically from an endless ocean of luminous turquoise-white clouds, each crowned with...
-* **Дата:** 10 December 2026
+* **Автор:** Jirass
+* **Промпт:** Gris Grimly Style. A vertical 3:4 gothic storybook illustration of a flying saucer stealing a  Eldrich horror  from a crooked farmyard. The saucer hangs at the top of the frame, its cold blue-white tr...
+* **Дата:** 11 December 2026
 
 ## 7. K-on! (`k-on.jpg`)
 ![Local](images/k-on.jpg)
-* **Файл:** `171.jpg`
+* **Файл:** `181.jpg`
 * **Папка:** `kon-illustration-archives-jpg`
-* **Дата:** 10 December 2026
+* **Дата:** 11 December 2026
 
 ---
 
