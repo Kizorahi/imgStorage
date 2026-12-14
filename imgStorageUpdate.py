@@ -7,10 +7,12 @@ UNSPLASH_KEY = os.environ.get("UNSPLASH_ACCESS_KEY")
 UNSPLASH_API = f"https://api.unsplash.com/photos/random?topics=wallpapers&orientation=landscape&client_id={UNSPLASH_KEY}"
 BING_API = "https://www.bing.com/HPImageArchive.aspx?format=js&idx=0&n=1&mkt=de-DE"
 WALLHAVEN_API = "https://wallhaven.cc/api/v1/search?categories=100&purity=100&sorting=date_added&order=desc"
+WALLHAVEN_ANIME_API = "https://wallhaven.cc/api/v1/search?categories=010&purity=100&sorting=date_added&order=desc"
 PICSUM_API = "https://picsum.photos/1920/1080"
 PIXABAY_KEY = os.environ.get("PIXABAY_API_KEY")
 PIXABAY_API = "https://pixabay.com/api/"
 CIVITAI_API = "https://civitai.com/api/v1/images"
+XIAOZHU_API = "https://img.xjh.me/random_img.php"
 
 VIDEO_EXTS = (".mp4", ".webm", ".mov", ".m4v", ".avi", ".mkv")
 
@@ -65,8 +67,11 @@ def get_pixabay_candidates(params_base, pages_to_try=5):
 
     return candidates, None
 
+
 CIVITAI_HISTORY_FILE = os.path.join(os.getcwd(), "images", "civitai_history.txt")
 CIVITAI_HISTORY_LIMIT = 500
+XIAOZHU_HISTORY_FILE = os.path.join(os.getcwd(), "images", "xiaozhu_history.txt")
+XIAOZHU_HISTORY_LIMIT = 500
 
 
 def load_civitai_history():
@@ -83,23 +88,49 @@ def save_civitai_history(history):
         f.write("\n".join(str(x) for x in history))
 
 
+def load_xiaozhu_history():
+    if not os.path.isfile(XIAOZHU_HISTORY_FILE):
+        return []
+    with open(XIAOZHU_HISTORY_FILE, "r", encoding="utf-8") as f:
+        return [line.strip() for line in f if line.strip()]
+
+
+def save_xiaozhu_history(history):
+    history = history[-XIAOZHU_HISTORY_LIMIT:]
+    os.makedirs(os.path.dirname(XIAOZHU_HISTORY_FILE), exist_ok=True)
+    with open(XIAOZHU_HISTORY_FILE, "w", encoding="utf-8") as f:
+        f.write("\n".join(str(x) for x in history))
+
+
+def fetch_wallhaven(url, label):
+    res = requests.get(url, headers=HEADERS, timeout=15)
+    res.raise_for_status()
+    items = res.json().get("data", [])
+    if not items:
+        return None, "empty response"
+    latest = items[0]
+    img_bytes = requests.get(latest["path"], headers=HEADERS, timeout=30).content
+    return {
+        "title": f"{label} #{latest['id']}",
+        "url": latest["url"],
+        "resolution": latest["resolution"],
+        "bytes": img_bytes,
+    }, None
+
+
 def fetch_all_wallpapers():
     today = datetime.date.today().strftime("%d %B %Y")
     images_dir = os.path.join(os.getcwd(), "images")
     os.makedirs(images_dir, exist_ok=True)
 
-    bing_data = None
-    bing_err = None
-    unsplash_data = None
-    unsplash_err = None
-    wallhaven_data = None
-    wallhaven_err = None
-    picsum_data = None
-    picsum_err = None
-    pixabay_data = None
-    pixabay_err = None
-    civitai_data = None
-    civitai_err = None
+    bing_data = bing_err = None
+    unsplash_data = unsplash_err = None
+    wallhaven_data = wallhaven_err = None
+    wallhaven_anime_data = wallhaven_anime_err = None
+    picsum_data = picsum_err = None
+    pixabay_data = pixabay_err = None
+    civitai_data = civitai_err = None
+    xiaozhu_data = xiaozhu_err = None
 
     # Bing
     try:
@@ -142,28 +173,35 @@ def fetch_all_wallpapers():
             unsplash_err = str(e)
             print(f"Error Unsplash: {e}")
 
-    # Wallhaven
+    # Wallhaven Latest
     try:
-        res = requests.get(WALLHAVEN_API, headers=HEADERS, timeout=15)
-        res.raise_for_status()
-        items = res.json().get("data", [])
-        if items:
-            latest_bg = items[0]
-            img_url = latest_bg["path"]
-            img_bytes = requests.get(img_url, headers=HEADERS, timeout=30).content
-
+        data, err = fetch_wallhaven(WALLHAVEN_API, "Wallhaven Latest")
+        if data:
             with open(os.path.join(images_dir, "wallhaven.jpg"), "wb") as f:
-                f.write(img_bytes)
-
-            wallhaven_data = {
-                "title": f"Wallhaven Wallpaper #{latest_bg['id']}",
-                "url": latest_bg["url"],
-                "resolution": latest_bg["resolution"],
-            }
+                f.write(data["bytes"])
+            wallhaven_data = {k: v for k, v in data.items() if k != "bytes"}
             print("Wallhaven added!")
+        else:
+            wallhaven_err = err
+            print(f"Error Wallhaven: {err}")
     except Exception as e:
         wallhaven_err = str(e)
         print(f"Error Wallhaven: {e}")
+
+    # Wallhaven Anime
+    try:
+        data, err = fetch_wallhaven(WALLHAVEN_ANIME_API, "Wallhaven Anime")
+        if data:
+            with open(os.path.join(images_dir, "wallhaven_anime.jpg"), "wb") as f:
+                f.write(data["bytes"])
+            wallhaven_anime_data = {k: v for k, v in data.items() if k != "bytes"}
+            print("Wallhaven Anime added!")
+        else:
+            wallhaven_anime_err = err
+            print(f"Error Wallhaven Anime: {err}")
+    except Exception as e:
+        wallhaven_anime_err = str(e)
+        print(f"Error Wallhaven Anime: {e}")
 
     # Picsum
     try:
@@ -320,6 +358,56 @@ def fetch_all_wallpapers():
         civitai_err = str(e)
         print(f"Error Civitai: {e}")
 
+    # Xiaozhu
+    try:
+        xiaozhu_params = {"type": "bg", "ctype": "acg", "return": "302"}
+        history = load_xiaozhu_history()
+        seen = set(history)
+
+        MAX_ATTEMPTS = 10
+        img_url = None
+        img_bytes = None
+
+        for attempt in range(1, MAX_ATTEMPTS + 1):
+            try:
+                res = requests.get(XIAOZHU_API, params=xiaozhu_params, headers=HEADERS,
+                                   timeout=20, allow_redirects=True)
+                res.raise_for_status()
+            except requests.RequestException as e:
+                print(f"  Xiaozhu attempt {attempt}: request error: {e}")
+                continue
+
+            if not res.headers.get("Content-Type", "").startswith("image/"):
+                print(f"  Xiaozhu attempt {attempt}: not image "
+                      f"({res.headers.get('Content-Type')})")
+                continue
+
+            final_url = res.url
+            if final_url not in seen:
+                img_url = final_url
+                img_bytes = res.content
+                break
+            print(f"  Xiaozhu attempt {attempt}: duplicate, retrying...")
+
+        if img_url:
+            with open(os.path.join(images_dir, "xiaozhu.jpg"), "wb") as f:
+                f.write(img_bytes)
+
+            history.append(img_url)
+            save_xiaozhu_history(history)
+
+            xiaozhu_data = {
+                "url": img_url,
+                "size_kb": len(img_bytes) // 1024,
+            }
+            print("Xiaozhu added!")
+        else:
+            xiaozhu_err = "no new unique image found after attempts"
+            print(f"Error Xiaozhu: {xiaozhu_err}")
+    except Exception as e:
+        xiaozhu_err = str(e)
+        print(f"Error Xiaozhu: {e}")
+
     readme_content = "# Daily Wallpaper Storage\n\n"
 
     # 1. Bing
@@ -348,8 +436,8 @@ def fetch_all_wallpapers():
         readme_content += f"{unsplash_err}\n\n"
     readme_content += "---\n\n"
 
-    # 3. Wallhaven
-    readme_content += "## 3. Wallhaven (`wallhaven.jpg`)\n"
+    # 3. Wallhaven Latest
+    readme_content += "## 3. Wallhaven Latest (`wallhaven.jpg`)\n"
     if wallhaven_data:
         readme_content += f"""![Wallhaven](images/wallhaven.jpg)
 * **Заголовок:** [{wallhaven_data['title']}]({wallhaven_data['url']})
@@ -361,8 +449,21 @@ def fetch_all_wallpapers():
         readme_content += f"{wallhaven_err}\n\n"
     readme_content += "---\n\n"
 
-    # 4. Picsum
-    readme_content += "## 4. Picsum (`picsum.jpg`)\n"
+    # 4. Wallhaven Anime
+    readme_content += "## 4. Wallhaven Anime (`wallhaven_anime.jpg`)\n"
+    if wallhaven_anime_data:
+        readme_content += f"""![Wallhaven Anime](images/wallhaven_anime.jpg)
+* **Заголовок:** [{wallhaven_anime_data['title']}]({wallhaven_anime_data['url']})
+* **Разрешение:** {wallhaven_anime_data['resolution']}
+* **Дата:** {today}
+
+"""
+    else:
+        readme_content += f"{wallhaven_anime_err}\n\n"
+    readme_content += "---\n\n"
+
+    # 5. Picsum
+    readme_content += "## 5. Picsum (`picsum.jpg`)\n"
     if picsum_data:
         readme_content += f"""![Picsum](images/picsum.jpg)
 * **Заголовок:** {picsum_data['title']}
@@ -374,8 +475,8 @@ def fetch_all_wallpapers():
         readme_content += f"{picsum_err}\n\n"
     readme_content += "---\n\n"
 
-    # 5. Pixabay
-    readme_content += "## 5. Pixabay (`pixabay.jpg`)\n"
+    # 6. Pixabay
+    readme_content += "## 6. Pixabay (`pixabay.jpg`)\n"
     if pixabay_data:
         readme_content += f"""![Pixabay](images/pixabay.jpg)
 * **Заголовок:** {pixabay_data['title']}
@@ -389,8 +490,8 @@ def fetch_all_wallpapers():
         readme_content += f"{pixabay_err}\n\n"
     readme_content += "---\n\n"
 
-    # 6. Civitai (AI)
-    readme_content += "## 6. Civitai AI Image (`civitai.jpg`)\n"
+    # 7. Civitai
+    readme_content += "## 7. Civitai AI Image (`civitai.jpg`)\n"
     if civitai_data:
         readme_content += f"""![Civitai](images/civitai.jpg)
 * **ID:** [{civitai_data['id']}]({civitai_data['url']})
@@ -402,6 +503,21 @@ def fetch_all_wallpapers():
 """
     else:
         readme_content += f"{civitai_err}\n\n"
+    readme_content += "---\n\n"
+
+    # 8. Xiaozhu
+    readme_content += "## 8. Xiaozhu Anime Background (`xiaozhu.jpg`)\n"
+    if xiaozhu_data:
+        readme_content += f"""![Xiaozhu](images/xiaozhu.jpg)
+* **Источник:** [岁月小筑](https://xjh.me/)
+* **Прямой URL:** [{xiaozhu_data['url']}]({xiaozhu_data['url']})
+* **Размер файла:** {xiaozhu_data['size_kb']} KB
+* **Разрешение:** 1920×1080 (заявлено API для `type=bg`)
+* **Дата:** {today}
+
+"""
+    else:
+        readme_content += f"{xiaozhu_err}\n\n"
 
     with open(os.path.join(os.getcwd(), "README.md"), "w", encoding="utf-8") as f:
         f.write(readme_content)
