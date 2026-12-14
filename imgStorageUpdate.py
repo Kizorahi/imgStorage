@@ -69,9 +69,9 @@ def get_pixabay_candidates(params_base, pages_to_try=5):
 
 
 CIVITAI_HISTORY_FILE = os.path.join(os.getcwd(), "images", "civitai_history.txt")
-CIVITAI_HISTORY_LIMIT = 500
+CIVITAI_HISTORY_LIMIT = 360
 XIAOZHU_HISTORY_FILE = os.path.join(os.getcwd(), "images", "xiaozhu_history.txt")
-XIAOZHU_HISTORY_LIMIT = 500
+XIAOZHU_HISTORY_LIMIT = 360
 
 
 def load_civitai_history():
