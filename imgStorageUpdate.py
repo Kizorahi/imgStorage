@@ -436,8 +436,8 @@ def fetch_all_wallpapers():
         readme_content += f"{unsplash_err}\n\n"
     readme_content += "---\n\n"
 
-    # 3. Wallhaven Latest
-    readme_content += "## 3. Wallhaven Latest (`wallhaven.jpg`)\n"
+    # 3. Wallhaven
+    readme_content += "## 3. Wallhaven (`wallhaven.jpg`)\n"
     if wallhaven_data:
         readme_content += f"""![Wallhaven](images/wallhaven.jpg)
 * **Заголовок:** [{wallhaven_data['title']}]({wallhaven_data['url']})
@@ -506,13 +506,12 @@ def fetch_all_wallpapers():
     readme_content += "---\n\n"
 
     # 8. Xiaozhu
-    readme_content += "## 8. Xiaozhu Anime Background (`xiaozhu.jpg`)\n"
+    readme_content += "## 8. Xiaozhu (`xiaozhu.jpg`)\n"
     if xiaozhu_data:
         readme_content += f"""![Xiaozhu](images/xiaozhu.jpg)
 * **Источник:** [岁月小筑](https://xjh.me/)
 * **Прямой URL:** [{xiaozhu_data['url']}]({xiaozhu_data['url']})
-* **Размер файла:** {xiaozhu_data['size_kb']} KB
-* **Разрешение:** 1920×1080 (заявлено API для `type=bg`)
+* **Разрешение:** 1920×1080
 * **Дата:** {today}
 
 """
