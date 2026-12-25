@@ -15,6 +15,14 @@ OPENVERSE_CLIENT_ID = os.environ.get("OPENVERSE_CLIENT_ID")
 OPENVERSE_CLIENT_SECRET = os.environ.get("OPENVERSE_CLIENT_SECRET")
 OPENVERSE_TOKEN_URL = "https://api.openverse.org/v1/auth_tokens/token/"
 OPENVERSE_IMAGES_URL = "https://api.openverse.org/v1/images/"
+OPENVERSE_QUERIES = [
+    "wallpaper landscape",
+    "4k wallpaper",
+    "desktop wallpaper",
+    "mountain landscape",
+    "minimalist wallpaper",
+    "night sky",
+]
 CIVITAI_API = "https://civitai.com/api/v1/images"
 XIAOZHU_API = "https://img.xjh.me/random_img.php"
 
@@ -33,8 +41,8 @@ def get_openverse_token(client_id, client_secret):
     res = requests.post(
         OPENVERSE_TOKEN_URL,
         data={
-            "client_id": client_id,
-            "client_secret": client_secret,
+            "client_id": client_id.strip(),
+            "client_secret": client_secret.strip(),
             "grant_type": "client_credentials",
         },
         headers=OPENVERSE_UA,
@@ -94,6 +102,8 @@ CIVITAI_HISTORY_FILE = os.path.join(os.getcwd(), "images", "civitai_history.txt"
 CIVITAI_HISTORY_LIMIT = 360
 XIAOZHU_HISTORY_FILE = os.path.join(os.getcwd(), "images", "xiaozhu_history.txt")
 XIAOZHU_HISTORY_LIMIT = 360
+OPENVERSE_HISTORY_FILE = os.path.join(os.getcwd(), "images", "openverse_history.txt")
+OPENVERSE_HISTORY_LIMIT = 360
 
 
 def load_civitai_history():
@@ -121,6 +131,20 @@ def save_xiaozhu_history(history):
     history = history[-XIAOZHU_HISTORY_LIMIT:]
     os.makedirs(os.path.dirname(XIAOZHU_HISTORY_FILE), exist_ok=True)
     with open(XIAOZHU_HISTORY_FILE, "w", encoding="utf-8") as f:
+        f.write("\n".join(str(x) for x in history))
+
+
+def load_openverse_history():
+    if not os.path.isfile(OPENVERSE_HISTORY_FILE):
+        return []
+    with open(OPENVERSE_HISTORY_FILE, "r", encoding="utf-8") as f:
+        return [line.strip() for line in f if line.strip()]
+
+
+def save_openverse_history(history):
+    history = history[-OPENVERSE_HISTORY_LIMIT:]
+    os.makedirs(os.path.dirname(OPENVERSE_HISTORY_FILE), exist_ok=True)
+    with open(OPENVERSE_HISTORY_FILE, "w", encoding="utf-8") as f:
         f.write("\n".join(str(x) for x in history))
 
 
@@ -437,33 +461,52 @@ def fetch_all_wallpapers():
             token = get_openverse_token(OPENVERSE_CLIENT_ID, OPENVERSE_CLIENT_SECRET)
             auth_headers = {**OPENVERSE_UA, "Authorization": f"Bearer {token}"}
 
-            params = {
-                "q": "wallpaper landscape",
-                "aspect_ratio": "wide",
-                "license": "cc0,pdm,by",
-                "page_size": 50,
-                "page": random.randint(1, 3),
-            }
-            res = requests.get(OPENVERSE_IMAGES_URL, params=params, headers=auth_headers, timeout=20)
-            res.raise_for_status()
-            results = res.json().get("results", [])
-
+            history = load_openverse_history()
+            used_ids = set(history)
             target_ratio = 16 / 9
-            candidates = []
-            for item in results:
-                w, h = item.get("width"), item.get("height")
-                if w and h and abs((w / h) - target_ratio) <= 0.25 and w >= 1200:
-                    candidates.append(item)
-            if not candidates:
-                candidates = results
+            max_ratio_diff = 0.18
+            min_width = 1200
+
+            queries = list(OPENVERSE_QUERIES)
+            random.shuffle(queries)
+
+            scored_candidates = []
+            for query in queries[:3]:
+                pages = [1, 2, 3, 4, 5]
+                random.shuffle(pages)
+                for page in pages[:2]:
+                    params = {
+                        "q": query,
+                        "aspect_ratio": "wide",
+                        "license": "cc0,pdm,by",
+                        "page_size": 50,
+                        "page": page,
+                    }
+                    res = requests.get(OPENVERSE_IMAGES_URL, params=params,
+                                       headers=auth_headers, timeout=20)
+                    res.raise_for_status()
+                    results = res.json().get("results", [])
+
+                    for item in results:
+                        item_id = str(item.get("id") or "")
+                        if not item_id or item_id in used_ids:
+                            continue
+                        w, h = item.get("width"), item.get("height")
+                        if not w or not h or h == 0 or w < min_width:
+                            continue
+                        diff = abs((w / h) - target_ratio)
+                        if diff <= max_ratio_diff:
+                            scored_candidates.append((diff, item))
+                if len(scored_candidates) >= 12:
+                    break
+
+            scored_candidates.sort(key=lambda pair: pair[0])
 
             chosen = None
             img_bytes = None
             used_url = None
-            pool = list(candidates)
-            random.shuffle(pool)
 
-            for item in pool[:10]:
+            for _, item in scored_candidates[:12]:
                 for url in (item.get("url"), item.get("thumbnail")):
                     if not url:
                         continue
@@ -484,6 +527,9 @@ def fetch_all_wallpapers():
                 with open(os.path.join(images_dir, "openverse.jpg"), "wb") as f:
                     f.write(img_bytes)
 
+                history.append(str(chosen["id"]))
+                save_openverse_history(history)
+
                 w, h = chosen.get("width"), chosen.get("height")
                 res_str = f"{w}x{h}" if w and h else "unknown"
                 creator = chosen.get("creator") or "Openverse"
@@ -499,7 +545,7 @@ def fetch_all_wallpapers():
                 }
                 print("Openverse added!")
             else:
-                openverse_err = "no downloadable image found"
+                openverse_err = "no new 16:9-like downloadable image found"
                 print(f"Error Openverse: {openverse_err}")
         except Exception as e:
             openverse_err = str(e)
