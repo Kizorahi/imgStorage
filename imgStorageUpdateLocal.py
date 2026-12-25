@@ -1,155 +1,134 @@
 import os
 import random
 import datetime
-import requests
+import shutil
 
-UNSPLASH_KEY = os.environ.get("UNSPLASH_ACCESS_KEY")
-UNSPLASH_API = f"https://api.unsplash.com/photos/random?topics=wallpapers&orientation=landscape&client_id={UNSPLASH_KEY}"
-BING_API = "https://www.bing.com/HPImageArchive.aspx?format=js&idx=0&n=1&mkt=de-DE"
-WALLHAVEN_API = "https://wallhaven.cc/api/v1/search?categories=100&purity=100&sorting=date_added&order=desc"
-WALLHAVEN_ANIME_API = "https://wallhaven.cc/api/v1/search?categories=010&purity=100&sorting=date_added&order=desc"
-PICSUM_API = "https://picsum.photos/1920/1080"
-PIXABAY_KEY = os.environ.get("PIXABAY_API_KEY")
-PIXABAY_API = "https://pixabay.com/api/"
-OPENVERSE_CLIENT_ID = os.environ.get("OPENVERSE_CLIENT_ID")
-OPENVERSE_CLIENT_SECRET = os.environ.get("OPENVERSE_CLIENT_SECRET")
-OPENVERSE_TOKEN_URL = "https://api.openverse.org/v1/auth_tokens/token/"
-OPENVERSE_IMAGES_URL = "https://api.openverse.org/v1/images/"
-OPENVERSE_QUERIES = [
-    "wallpaper landscape",
-    "4k wallpaper",
-    "desktop wallpaper",
-    "mountain landscape",
-    "minimalist wallpaper",
-    "night sky",
-]
-CIVITAI_API = "https://civitai.com/api/v1/images"
-XIAOZHU_API = "https://img.xjh.me/random_img.php"
+BASE_DIR = os.path.join(os.getcwd(), "images", "K-on!")
+HISTORY_FILE = os.path.join(BASE_DIR, "history.txt")
+OUTPUT_IMAGE = os.path.join(os.getcwd(), "images", "k-on.jpg")
+README_FILE = os.path.join(os.getcwd(), "README.md")
 
-VIDEO_EXTS = (".mp4", ".webm", ".mov", ".m4v", ".avi", ".mkv")
+RESERVE_LIMIT = 360
 
-HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-                  "(KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
-}
-OPENVERSE_UA = {
-    "User-Agent": "DailyWallpaperFetcher/1.0 (github-actions)"
-}
+SECTION_HEADER = "## 9. K-on! (`k-on.jpg`)\n"
 
 
-def get_openverse_token(client_id, client_secret):
-    res = requests.post(
-        OPENVERSE_TOKEN_URL,
-        data={
-            "client_id": client_id,
-            "client_secret": client_secret,
-            "grant_type": "client_credentials",
-        },
-        headers=OPENVERSE_UA,
-        timeout=20,
-    )
-    res.raise_for_status()
-    return res.json()["access_token"]
+def collect_images():
+    exts = {".jpg", ".jpeg", ".png", ".webp", ".bmp"}
+    found = []
+    if not os.path.isdir(BASE_DIR):
+        return found
 
-
-def get_pixabay_candidates(params_base, pages_to_try=5):
-    try:
-        probe = dict(params_base, page=1)
-        res = requests.get(PIXABAY_API, params=probe, headers=HEADERS, timeout=15)
-        res.raise_for_status()
-        total = res.json().get("totalHits", 0)
-    except Exception as e:
-        return [], str(e)
-
-    per_page = params_base["per_page"]
-    total_pages = min((total + per_page - 1) // per_page, 50)
-
-    if total_pages < 1:
-        return [], None
-
-    target_ratio = 16 / 9
-    tried = set()
-    candidates = []
-
-    for _ in range(pages_to_try):
-        page = random.randint(1, total_pages)
-        if page in tried:
+    for entry in os.listdir(BASE_DIR):
+        sub = os.path.join(BASE_DIR, entry)
+        if not os.path.isdir(sub):
             continue
-        tried.add(page)
-
-        try:
-            res = requests.get(PIXABAY_API, params=dict(params_base, page=page),
-                               headers=HEADERS, timeout=15)
-            res.raise_for_status()
-            hits = res.json().get("hits", [])
-        except Exception as e:
-            return [], str(e)
-
-        for h in hits:
-            w, hh = h.get("imageWidth"), h.get("imageHeight")
-            if not w or not hh:
-                continue
-            if abs(w / hh - target_ratio) <= 0.15:
-                candidates.append(h)
-
-        if len(candidates) >= 5:
-            break
-
-    return candidates, None
+        for f in os.listdir(sub):
+            path = os.path.join(sub, f)
+            if os.path.isfile(path) and os.path.splitext(f)[1].lower() in exts:
+                found.append(os.path.relpath(path, BASE_DIR))
+    return found
 
 
-CIVITAI_HISTORY_FILE = os.path.join(os.getcwd(), "images", "civitai_history.txt")
-CIVITAI_HISTORY_LIMIT = 360
-XIAOZHU_HISTORY_FILE = os.path.join(os.getcwd(), "images", "xiaozhu_history.txt")
-XIAOZHU_HISTORY_LIMIT = 360
-OPENVERSE_HISTORY_FILE = os.path.join(os.getcwd(), "images", "openverse_history.txt")
-OPENVERSE_HISTORY_LIMIT = 360
-
-
-def load_history(file_path):
-    if not os.path.isfile(file_path):
+def load_history():
+    if not os.path.isfile(HISTORY_FILE):
         return []
-    with open(file_path, "r", encoding="utf-8") as f:
+    with open(HISTORY_FILE, "r", encoding="utf-8") as f:
         return [line.strip() for line in f if line.strip()]
 
 
-def save_history(file_path, history, limit):
-    history = history[-limit:]
-    os.makedirs(os.path.dirname(file_path), exist_ok=True)
-    with open(file_path, "w", encoding="utf-8") as f:
-        f.write("\n".join(str(x) for x in history))
+def save_history(history):
+    history = history[-RESERVE_LIMIT:]
+    os.makedirs(os.path.dirname(HISTORY_FILE), exist_ok=True)
+    with open(HISTORY_FILE, "w", encoding="utf-8") as f:
+        f.write("\n".join(history))
 
 
-def load_civitai_history():
-    return load_history(CIVITAI_HISTORY_FILE)
+def pick_unique_image():
+    all_images = collect_images()
+    if not all_images:
+        return None, "no images found*"
+
+    history = load_history()
+
+    recent = history[-RESERVE_LIMIT:]
+    used = set(recent)
+
+    available = [p for p in all_images if p not in used]
+
+    if not available:
+        if recent:
+            chosen = recent[0]
+            recent = recent[1:]
+        else:
+            chosen = random.choice(all_images)
+    else:
+        chosen = random.choice(available)
+
+    recent.append(chosen)
+    save_history(recent)
+    return chosen, None
 
 
-def save_civitai_history(history):
-    save_history(CIVITAI_HISTORY_FILE, history, CIVITAI_HISTORY_LIMIT)
+def copy_to_output(rel_path):
+    src = os.path.join(BASE_DIR, rel_path)
+    os.makedirs(os.path.dirname(OUTPUT_IMAGE), exist_ok=True)
+    shutil.copyfile(src, OUTPUT_IMAGE)
+    return OUTPUT_IMAGE
 
 
-def load_xiaozhu_history():
-    return load_history(XIAOZHU_HISTORY_FILE)
+def build_section(rel_path, error=None):
+    today = datetime.date.today().strftime("%d %B %Y")
+    if rel_path:
+        folder = os.path.dirname(rel_path) or "."
+        fname = os.path.basename(rel_path)
+        return (
+            SECTION_HEADER
+            + f"""![Local](images/k-on.jpg)
+* **Файл:** `{fname}`
+* **Папка:** `{folder}`
+* **Дата:** {today}
+
+---
+
+"""
+        )
+    return SECTION_HEADER + f"{error}\n\n---\n\n"
 
 
-def save_xiaozhu_history(history):
-    save_history(XIAOZHU_HISTORY_FILE, history, XIAOZHU_HISTORY_LIMIT)
+def merge_into_readme(section_text):
+    if os.path.isfile(README_FILE):
+        with open(README_FILE, "r", encoding="utf-8") as f:
+            content = f.read()
+    else:
+        content = "# Daily Wallpaper Storage\n\n"
+
+    if SECTION_HEADER in content:
+        before, _, rest = content.partition(SECTION_HEADER)
+        _, sep, after = rest.partition("---\n\n")
+        if sep:
+            content = before + after
+        else:
+            content = before
+
+    content = content.rstrip() + "\n\n"
+    content += section_text
+
+    with open(README_FILE, "w", encoding="utf-8") as f:
+        f.write(content)
 
 
-def load_openverse_history():
-    return load_history(OPENVERSE_HISTORY_FILE)
+def fetch_local_wallpaper():
+    rel_path, err = pick_unique_image()
+    if err:
+        print(f"Error Local: {err}")
+        merge_into_readme(build_section(None, err))
+        return
+
+    copy_to_output(rel_path)
+    merge_into_readme(build_section(rel_path))
+    print(f"Local added: {rel_path}")
 
 
-def save_openverse_history(history):
-    save_history(OPENVERSE_HISTORY_FILE, history, OPENVERSE_HISTORY_LIMIT)
-
-
-def fetch_wallhaven(url, label):
-    res = requests.get(url, headers=HEADERS, timeout=15)
-    res.raise_for_status()
-    items = res.json().get("data", [])
-    if not items:
-        return None, "empty response"
-    latest = items[0]
-    img_bytes = requests.get(latest["path"], headers=HEADERS, timeout=30).content
-    return {
+if __name__ == "__main__":
+    fetch_local_wallpaper()
