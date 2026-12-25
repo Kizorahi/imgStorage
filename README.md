@@ -10,9 +10,9 @@
 
 ## 2. Unsplash (`unsplash.jpg`)
 ![Unsplash](images/unsplash.jpg)
-* **Описание:** A blurred silhouette of a person walking along a sandy beach by the ocean
+* **Описание:** A woman in a hat and coat walking past a tree in a snowy field
 * **Дата:** 25 December 2026
-* **Автор:** [Salim Da](https://unsplash.com/@svliiim)
+* **Автор:** [Aleksandra Sapozhnikova](https://unsplash.com/@rruprrup)
 
 ---
 
@@ -35,27 +35,27 @@
 ## 5. Picsum (`picsum.jpg`)
 ![Picsum](images/picsum.jpg)
 * **Заголовок:** Picsum Random Photo
-* **Источник:** [https://fastly.picsum.photos/id/1023/1920/1080.jpg?hmac=rlsKP6YbqSnw8h-HfW2RCyu3MKkG90hNhLsOsEuGXj8](https://fastly.picsum.photos/id/1023/1920/1080.jpg?hmac=rlsKP6YbqSnw8h-HfW2RCyu3MKkG90hNhLsOsEuGXj8)
+* **Источник:** [https://fastly.picsum.photos/id/881/1920/1080.jpg?hmac=aBeBeF5UHbKl8s2TmoqJPLFLH6UidWWrA3nAG_QFg5U](https://fastly.picsum.photos/id/881/1920/1080.jpg?hmac=aBeBeF5UHbKl8s2TmoqJPLFLH6UidWWrA3nAG_QFg5U)
 * **Дата:** 25 December 2026
 
 ---
 
 ## 6. Pixabay (`pixabay.jpg`)
 ![Pixabay](images/pixabay.jpg)
-* **Заголовок:** Sunset, lake, mist, fog, shore, rock, tree, water, landscape, nature, twilight, sunbeam, reflection, silhouette, serene, moody, dusk, cloud, tranquil, wallpaper
-* **Разрешение:** 3200x1800
-* **Источник:** [https://pixabay.com/photos/sunset-ocean-twilight-shore-7449868/](https://pixabay.com/photos/sunset-ocean-twilight-shore-7449868/)
-* **Автор:** [jplenio](https://pixabay.com/photos/sunset-ocean-twilight-shore-7449868/)
+* **Заголовок:** Bokeh, light, glow, abstract, background, blur, defocused, sparkle, shimmer, particle, dust, soft-focus, luminous, pink, purple, golden, dark, texture, wallpaper, backdrop
+* **Разрешение:** 3840x2160
+* **Источник:** [https://pixabay.com/photos/lights-glow-bokeh-abstract-1772978/](https://pixabay.com/photos/lights-glow-bokeh-abstract-1772978/)
+* **Автор:** [tommyvideo](https://pixabay.com/photos/lights-glow-bokeh-abstract-1772978/)
 * **Дата:** 25 December 2026
 
 ---
 
 ## 7. Civitai AI Image (`civitai.jpg`)
 ![Civitai](images/civitai.jpg)
-* **ID:** [152834544](https://civitai.com/images/152834544)
-* **Разрешение:** 1600x672
-* **Автор:** Thasmodius
-* **Промпт:** During a perfect lunch break, a stunning Isekai harem group gathers at a rustic restaurant featuring wooden furnishings and intricate decor. The room glows with warm lighting that highlights the magic...
+* **ID:** [153267900](https://civitai.com/images/153267900)
+* **Разрешение:** 1216x832
+* **Автор:** oli95522
+* **Промпт:** solo, 2D, 1girl, trizza, homestuck troll, grey skin, pointy ears, fins, earrings, black hair, short hair, horns, pink lips, sharp teeth, snarling, yellow sclera, black eyes, jewelry, sleeveless dress,...
 * **Дата:** 25 December 2026
 
 ---
@@ -63,18 +63,18 @@
 ## 8. Xiaozhu (`xiaozhu.jpg`)
 ![Xiaozhu](images/xiaozhu.jpg)
 * **Источник:** [岁月小筑](https://xjh.me/)
-* **Прямой URL:** [https://img.xjh.me/desktop/acg/62946993_p0.jpg](https://img.xjh.me/desktop/acg/62946993_p0.jpg)
+* **Прямой URL:** [https://img.xjh.me/desktop/acg/63387472_p0.jpg](https://img.xjh.me/desktop/acg/63387472_p0.jpg)
 * **Разрешение:** 1920×1080
 * **Дата:** 25 December 2026
 
 ---
 
 ## 9. Openverse (`openverse.jpg`)
-401 Client Error: Unauthorized for url: https://api.openverse.org/v1/images/?q=desktop+wallpaper&aspect_ratio=wide&license=cc0%2Cpdm%2Cby&page_size=50&page=5
+no downloadable image found
 
 ## 9. K-on! (`k-on.jpg`)
 ![Local](images/k-on.jpg)
-* **Файл:** `168.jpg`
+* **Файл:** `331.jpg`
 * **Папка:** `kon-illustration-archives-jpg`
 * **Дата:** 25 December 2026
 
