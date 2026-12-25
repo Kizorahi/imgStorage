@@ -14,9 +14,6 @@ PIXABAY_API = "https://pixabay.com/api/"
 OPENVERSE_CLIENT_ID = os.environ.get("OPENVERSE_CLIENT_ID")
 OPENVERSE_CLIENT_SECRET = os.environ.get("OPENVERSE_CLIENT_SECRET")
 OPENVERSE_TOKEN_URL = "https://api.openverse.org/v1/auth_tokens/token/"
-token = get_openverse_token(OPENVERSE_CLIENT_ID, OPENVERSE_CLIENT_SECRET)
-print("OV token len:", len(token) if token else 0, flush=True)
-auth_headers = {**OPENVERSE_UA, "Authorization": f"Bearer {token}"}
 OPENVERSE_IMAGES_URL = "https://api.openverse.org/v1/images/"
 OPENVERSE_QUERIES = [
     "wallpaper landscape",
