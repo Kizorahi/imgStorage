@@ -10,9 +10,9 @@
 
 ## 2. Unsplash (`unsplash.jpg`)
 ![Unsplash](images/unsplash.jpg)
-* **Описание:** A sheer white curtain with blue floral patterns hanging in a wooden window frame
+* **Описание:** Large red and white candy cane decorations outside a building in new york city
 * **Дата:** 25 December 2026
-* **Автор:** [Liana S](https://unsplash.com/@cherstve_pechivo)
+* **Автор:** [Jon Tyson](https://unsplash.com/@jontyson)
 
 ---
 
@@ -26,8 +26,8 @@
 
 ## 4. Wallhaven Anime (`wallhaven_anime.jpg`)
 ![Wallhaven Anime](images/wallhaven_anime.jpg)
-* **Заголовок:** [Wallhaven Anime #3qyll3](https://wallhaven.cc/w/3qyll3)
-* **Разрешение:** 1920x1080
+* **Заголовок:** [Wallhaven Anime #xe38oz](https://wallhaven.cc/w/xe38oz)
+* **Разрешение:** 7663x4274
 * **Дата:** 25 December 2026
 
 ---
@@ -35,27 +35,27 @@
 ## 5. Picsum (`picsum.jpg`)
 ![Picsum](images/picsum.jpg)
 * **Заголовок:** Picsum Random Photo
-* **Источник:** [https://fastly.picsum.photos/id/129/1920/1080.jpg?hmac=El-gJUptoDKqIqalfTFwc3EvIp0rKnPspMt18sZzvTk](https://fastly.picsum.photos/id/129/1920/1080.jpg?hmac=El-gJUptoDKqIqalfTFwc3EvIp0rKnPspMt18sZzvTk)
+* **Источник:** [https://fastly.picsum.photos/id/640/1920/1080.jpg?hmac=dE0vNYNXgV8c9geSHrLfDFufgntUIV4c1te8pqBxrk8](https://fastly.picsum.photos/id/640/1920/1080.jpg?hmac=dE0vNYNXgV8c9geSHrLfDFufgntUIV4c1te8pqBxrk8)
 * **Дата:** 25 December 2026
 
 ---
 
 ## 6. Pixabay (`pixabay.jpg`)
 ![Pixabay](images/pixabay.jpg)
-* **Заголовок:** Cloud, sky, cumulus, cloudscape, blue, white, atmosphere, heavenly, airy, soft, fluffy, nature, weather, daylight, serene, dreamy, background, wallpaper, copyspace, horizon
-* **Разрешение:** 1920x1062
-* **Источник:** [https://pixabay.com/photos/clouds-sky-background-wallpaper-1923545/](https://pixabay.com/photos/clouds-sky-background-wallpaper-1923545/)
-* **Автор:** [Chainver-gallery](https://pixabay.com/photos/clouds-sky-background-wallpaper-1923545/)
+* **Заголовок:** Galaxy, universe, hd wallpaper, cool backgrounds, 4k wallpaper, free wallpaper, windows wallpaper, space, 4k wallpaper 1920x1080, cosmos, background, beautiful wallpaper, full hd wallpaper, space wallpaper, stars, wallpaper 4k, outer space, psychedelic, desktop backgrounds, laptop wallpaper, wallpaper, free background, digital art, visual art, black hole, wallpaper hd, mac wallpaper, nebula
+* **Разрешение:** 3840x2160
+* **Источник:** [https://pixabay.com/photos/galaxy-universe-space-cosmos-6544509/](https://pixabay.com/photos/galaxy-universe-space-cosmos-6544509/)
+* **Автор:** [Ebenezer42](https://pixabay.com/photos/galaxy-universe-space-cosmos-6544509/)
 * **Дата:** 25 December 2026
 
 ---
 
 ## 7. Civitai AI Image (`civitai.jpg`)
 ![Civitai](images/civitai.jpg)
-* **ID:** [152358986](https://civitai.com/images/152358986)
-* **Разрешение:** 1672x941
-* **Автор:** KONI22NIANAKY
-* **Промпт:** flying part2,
+* **ID:** [152002031](https://civitai.com/images/152002031)
+* **Разрешение:** 3856x2176
+* **Автор:** wetleaf
+* **Промпт:** photograph from a low-angle upward perspective showing a young woman with chin-length dark hair and bangs leaning casually against the door of a glossy bright red car parked beside a winding mountain ...
 * **Дата:** 25 December 2026
 
 ---
@@ -63,7 +63,7 @@
 ## 8. Xiaozhu (`xiaozhu.jpg`)
 ![Xiaozhu](images/xiaozhu.jpg)
 * **Источник:** [岁月小筑](https://xjh.me/)
-* **Прямой URL:** [https://img.xjh.me/desktop/acg/62519151_p0.jpg](https://img.xjh.me/desktop/acg/62519151_p0.jpg)
+* **Прямой URL:** [https://img.xjh.me/desktop/acg/63403302_p0.jpg](https://img.xjh.me/desktop/acg/63403302_p0.jpg)
 * **Разрешение:** 1920×1080
 * **Дата:** 25 December 2026
 
@@ -74,7 +74,7 @@
 
 ## 9. K-on! (`k-on.jpg`)
 ![Local](images/k-on.jpg)
-* **Файл:** `245.jpg`
+* **Файл:** `263.jpg`
 * **Папка:** `kon-illustration-archives-jpg`
 * **Дата:** 25 December 2026
 
