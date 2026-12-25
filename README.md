@@ -10,9 +10,9 @@
 
 ## 2. Unsplash (`unsplash.jpg`)
 ![Unsplash](images/unsplash.jpg)
-* **Описание:** Large red and white candy cane decorations outside a building in new york city
+* **Описание:** A wooden lifeguard tower on a lake in kranjska gora with mountains in the background
 * **Дата:** 25 December 2026
-* **Автор:** [Jon Tyson](https://unsplash.com/@jontyson)
+* **Автор:** [Vincent Yap](https://unsplash.com/@chonky_films)
 
 ---
 
@@ -35,27 +35,27 @@
 ## 5. Picsum (`picsum.jpg`)
 ![Picsum](images/picsum.jpg)
 * **Заголовок:** Picsum Random Photo
-* **Источник:** [https://fastly.picsum.photos/id/640/1920/1080.jpg?hmac=dE0vNYNXgV8c9geSHrLfDFufgntUIV4c1te8pqBxrk8](https://fastly.picsum.photos/id/640/1920/1080.jpg?hmac=dE0vNYNXgV8c9geSHrLfDFufgntUIV4c1te8pqBxrk8)
+* **Источник:** [https://fastly.picsum.photos/id/594/1920/1080.jpg?hmac=8SZ-XS57j8xt6GXha7I8CriN09W5eIDsm6yEwRXA2TM](https://fastly.picsum.photos/id/594/1920/1080.jpg?hmac=8SZ-XS57j8xt6GXha7I8CriN09W5eIDsm6yEwRXA2TM)
 * **Дата:** 25 December 2026
 
 ---
 
 ## 6. Pixabay (`pixabay.jpg`)
 ![Pixabay](images/pixabay.jpg)
-* **Заголовок:** Galaxy, universe, hd wallpaper, cool backgrounds, 4k wallpaper, free wallpaper, windows wallpaper, space, 4k wallpaper 1920x1080, cosmos, background, beautiful wallpaper, full hd wallpaper, space wallpaper, stars, wallpaper 4k, outer space, psychedelic, desktop backgrounds, laptop wallpaper, wallpaper, free background, digital art, visual art, black hole, wallpaper hd, mac wallpaper, nebula
+* **Заголовок:** Galaxy, spiral-galaxy, space, universe, starfield, cosmos, nebula, astronomy, celestial, interstellar, deep-space, glow, purple, blue, black, background, fantasy, mystery, night, wallpaper
 * **Разрешение:** 3840x2160
-* **Источник:** [https://pixabay.com/photos/galaxy-universe-space-cosmos-6544509/](https://pixabay.com/photos/galaxy-universe-space-cosmos-6544509/)
-* **Автор:** [Ebenezer42](https://pixabay.com/photos/galaxy-universe-space-cosmos-6544509/)
+* **Источник:** [https://pixabay.com/photos/astronomy-space-darkness-science-3173669/](https://pixabay.com/photos/astronomy-space-darkness-science-3173669/)
+* **Автор:** [Gam-Ol](https://pixabay.com/photos/astronomy-space-darkness-science-3173669/)
 * **Дата:** 25 December 2026
 
 ---
 
 ## 7. Civitai AI Image (`civitai.jpg`)
 ![Civitai](images/civitai.jpg)
-* **ID:** [152002031](https://civitai.com/images/152002031)
-* **Разрешение:** 3856x2176
-* **Автор:** wetleaf
-* **Промпт:** photograph from a low-angle upward perspective showing a young woman with chin-length dark hair and bangs leaning casually against the door of a glossy bright red car parked beside a winding mountain ...
+* **ID:** [153372633](https://civitai.com/images/153372633)
+* **Разрешение:** 1600x960
+* **Автор:** adondlin255
+* **Промпт:** 2026, in'ei, Chiaroscuro, . <lora:BruHoInOff_(Architecture)_(Flux)_(AD):1> BruHoInOff, brutalist style home office.   A high quality high resolution illustrative 8K hyper realistic cel shaded shot of ...
 * **Дата:** 25 December 2026
 
 ---
@@ -63,18 +63,24 @@
 ## 8. Xiaozhu (`xiaozhu.jpg`)
 ![Xiaozhu](images/xiaozhu.jpg)
 * **Источник:** [岁月小筑](https://xjh.me/)
-* **Прямой URL:** [https://img.xjh.me/desktop/acg/63403302_p0.jpg](https://img.xjh.me/desktop/acg/63403302_p0.jpg)
+* **Прямой URL:** [https://img.xjh.me/desktop/acg/43708756_p0.jpg](https://img.xjh.me/desktop/acg/43708756_p0.jpg)
 * **Разрешение:** 1920×1080
 * **Дата:** 25 December 2026
 
 ---
 
 ## 9. Openverse (`openverse.jpg`)
-401 Client Error: Unauthorized for url: https://api.openverse.org/v1/images/?q=desktop+wallpaper&aspect_ratio=wide&license=cc0%2Cpdm%2Cby&page_size=50&page=5
+![Openverse](images/openverse.jpg)
+* **Заголовок:** Afghanistan
+* **Разрешение:** 1024x240
+* **Лицензия:** by 2.0
+* **Источник:** [https://www.flickr.com/photos/53477219@N02/6011108526](https://www.flickr.com/photos/53477219@N02/6011108526)
+* **Автор:** [R9 Studios FL (Thanks to all the fans!!!)](https://www.flickr.com/photos/53477219@N02)
+* **Дата:** 25 December 2026
 
 ## 9. K-on! (`k-on.jpg`)
 ![Local](images/k-on.jpg)
-* **Файл:** `263.jpg`
+* **Файл:** `392.jpg`
 * **Папка:** `kon-illustration-archives-jpg`
 * **Дата:** 25 December 2026
 
