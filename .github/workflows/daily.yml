@@ -31,8 +31,6 @@ jobs:
         env:
           UNSPLASH_ACCESS_KEY: ${{ secrets.UNDAILY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY }}
-          OPENVERSE_CLIENT_ID: ${{ secrets.OPENVERSE_CLIENT_ID }}
-          OPENVERSE_CLIENT_SECRET: ${{ secrets.OPENVERSE_CLIENT_SECRET }}
         run: |
           python imgStorageUpdate.py
           python imgStorageUpdateLocal.py
