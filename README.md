@@ -4,15 +4,15 @@
 ![Bing](images/bing.jpg)
 * **Заголовок:** Frische Winterluft
 * **Описание:** Peak-District-Nationalpark, Derbyshire, England (© Pete Rowbottom/Getty Images)
-* **Дата:** 25 December 2026
+* **Дата:** 26 December 2026
 
 ---
 
 ## 2. Unsplash (`unsplash.jpg`)
 ![Unsplash](images/unsplash.jpg)
-* **Описание:** A woman in a hat and coat walking past a tree in a snowy field
-* **Дата:** 25 December 2026
-* **Автор:** [Aleksandra Sapozhnikova](https://unsplash.com/@rruprrup)
+* **Описание:** An owl with orange eyes flying low over a snow-covered ground in a forest
+* **Дата:** 26 December 2026
+* **Автор:** [Pavel Matějíček](https://unsplash.com/@spajk)
 
 ---
 
@@ -20,7 +20,7 @@
 ![Wallhaven](images/wallhaven.jpg)
 * **Заголовок:** [Wallhaven Latest #6lgdo7](https://wallhaven.cc/w/6lgdo7)
 * **Разрешение:** 3840x2160
-* **Дата:** 25 December 2026
+* **Дата:** 26 December 2026
 
 ---
 
@@ -28,55 +28,50 @@
 ![Wallhaven Anime](images/wallhaven_anime.jpg)
 * **Заголовок:** [Wallhaven Anime #xe38oz](https://wallhaven.cc/w/xe38oz)
 * **Разрешение:** 7663x4274
-* **Дата:** 25 December 2026
+* **Дата:** 26 December 2026
 
 ---
 
 ## 5. Picsum (`picsum.jpg`)
 ![Picsum](images/picsum.jpg)
 * **Заголовок:** Picsum Random Photo
-* **Источник:** [https://fastly.picsum.photos/id/881/1920/1080.jpg?hmac=aBeBeF5UHbKl8s2TmoqJPLFLH6UidWWrA3nAG_QFg5U](https://fastly.picsum.photos/id/881/1920/1080.jpg?hmac=aBeBeF5UHbKl8s2TmoqJPLFLH6UidWWrA3nAG_QFg5U)
-* **Дата:** 25 December 2026
+* **Источник:** [https://fastly.picsum.photos/id/722/1920/1080.jpg?hmac=hWsK4GsYhZkjB2v210v1PbzPs8HMOn3z_Y5ws0dRgvM](https://fastly.picsum.photos/id/722/1920/1080.jpg?hmac=hWsK4GsYhZkjB2v210v1PbzPs8HMOn3z_Y5ws0dRgvM)
+* **Дата:** 26 December 2026
 
 ---
 
 ## 6. Pixabay (`pixabay.jpg`)
 ![Pixabay](images/pixabay.jpg)
-* **Заголовок:** Bokeh, light, glow, abstract, background, blur, defocused, sparkle, shimmer, particle, dust, soft-focus, luminous, pink, purple, golden, dark, texture, wallpaper, backdrop
-* **Разрешение:** 3840x2160
-* **Источник:** [https://pixabay.com/photos/lights-glow-bokeh-abstract-1772978/](https://pixabay.com/photos/lights-glow-bokeh-abstract-1772978/)
-* **Автор:** [tommyvideo](https://pixabay.com/photos/lights-glow-bokeh-abstract-1772978/)
-* **Дата:** 25 December 2026
+* **Заголовок:** Background, wallpaper, bokeh, light, starburst, glow, sparkle, abstract, holiday, christmas, new-year, celebration, festive, decoration, backdrop, blurred, shimmer, red, orange, golden
+* **Разрешение:** 4396x2454
+* **Источник:** [https://pixabay.com/photos/background-wallpaper-bokeh-lights-3009939/](https://pixabay.com/photos/background-wallpaper-bokeh-lights-3009939/)
+* **Автор:** [monicore](https://pixabay.com/photos/background-wallpaper-bokeh-lights-3009939/)
+* **Дата:** 26 December 2026
 
 ---
 
 ## 7. Civitai AI Image (`civitai.jpg`)
 ![Civitai](images/civitai.jpg)
-* **ID:** [153267900](https://civitai.com/images/153267900)
-* **Разрешение:** 1216x832
-* **Автор:** oli95522
-* **Промпт:** solo, 2D, 1girl, trizza, homestuck troll, grey skin, pointy ears, fins, earrings, black hair, short hair, horns, pink lips, sharp teeth, snarling, yellow sclera, black eyes, jewelry, sleeveless dress,...
-* **Дата:** 25 December 2026
+* **ID:** [152671672](https://civitai.com/images/152671672)
+* **Разрешение:** 2048x1152
+* **Автор:** FLESK
+* **Промпт:** THE RED WORLD // THE CITY BENEATH THE RED SUN An immense surreal depiction of a Japanese city under an enormous, unnaturally flat crimson sun. A sprawling Japanese urban district stretches toward the ...
+* **Дата:** 26 December 2026
 
 ---
 
 ## 8. Xiaozhu (`xiaozhu.jpg`)
 ![Xiaozhu](images/xiaozhu.jpg)
 * **Источник:** [岁月小筑](https://xjh.me/)
-* **Прямой URL:** [https://img.xjh.me/desktop/acg/63387472_p0.jpg](https://img.xjh.me/desktop/acg/63387472_p0.jpg)
+* **Прямой URL:** [https://img.xjh.me/desktop/acg/55769311_p0.jpg](https://img.xjh.me/desktop/acg/55769311_p0.jpg)
 * **Разрешение:** 1920×1080
-* **Дата:** 25 December 2026
-
----
-
-## 9. Openverse (`openverse.jpg`)
-no downloadable image found
+* **Дата:** 26 December 2026
 
 ## 9. K-on! (`k-on.jpg`)
 ![Local](images/k-on.jpg)
-* **Файл:** `331.jpg`
+* **Файл:** `270.jpg`
 * **Папка:** `kon-illustration-archives-jpg`
-* **Дата:** 25 December 2026
+* **Дата:** 26 December 2026
 
 ---
 
